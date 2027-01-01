@@ -212,9 +212,14 @@ FREELANCERMAP_CATEGORIES = ["web-and-software-development"]
 # ---------------------------------------------------------------------------
 # Scheduler (24/7 loop)
 # ---------------------------------------------------------------------------
-# Round-robin: hit ONE portal, wait this many seconds, hit the next, and so on.
-# With 5 portals and 10s stagger, each portal is refreshed about every 50s.
-SCHEDULE_STAGGER_SECONDS = 10         # seconds between consecutive portal requests
+# Round-robin: hit ONE portal, wait SCHEDULE_STAGGER_SECONDS, hit the next, and so
+# on. After every portal has been hit once (a full rotation), sleep
+# SCHEDULE_ROTATION_PAUSE_SECONDS before starting the next rotation. With the
+# defaults below (6 portals, 10s stagger, 600s pause) each portal is refreshed
+# about once every ~11 minutes.
+SCHEDULE_STAGGER_SECONDS = int(os.getenv("SCHEDULE_STAGGER_SECONDS", "10"))   # seconds between consecutive portal requests
+SCHEDULE_ROTATION_PAUSE_SECONDS = int(os.getenv("SCHEDULE_ROTATION_PAUSE_SECONDS", "600"))  # seconds to rest after a full rotation (0 = continuous)
+SCHEDULE_HEARTBEAT_SECONDS = int(os.getenv("SCHEDULE_HEARTBEAT_SECONDS", "30"))  # how often to log an "alive" heartbeat during the rotation pause (0 = off)
 SCHEDULE_MAX_JOBS_PER_CYCLE = 50      # newest N per portal each hit (dedup handles the rest)
 SCHEDULE_ERROR_BACKOFF = 30           # seconds to wait after an unexpected error
 

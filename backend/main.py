@@ -73,6 +73,7 @@ def _start_scraper() -> None:
         kwargs={
             "stagger": config.SCHEDULE_STAGGER_SECONDS,
             "max_jobs": config.SCHEDULE_MAX_JOBS_PER_CYCLE,
+            "rotation_pause": config.SCHEDULE_ROTATION_PAUSE_SECONDS,
             "stop_event": _scraper_stop,
         },
         name="scraper-loop",

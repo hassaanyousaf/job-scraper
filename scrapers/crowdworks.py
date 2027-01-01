@@ -21,11 +21,17 @@ import html as htmllib
 import json
 import re
 
+from bs4 import BeautifulSoup
+
 import config
 from scrapers.base import BaseScraper
 from utils.client_extract import mine_description
 
 _VUE_RE = re.compile(r'id="vue-container"[^>]*\sdata="([^"]*)"')
+
+# Selectors for the full job body on the detail page (/public/jobs/<id>), which is
+# server-rendered HTML (no vue-container). First match wins.
+_DETAIL_SELECTORS = (".job_offer_detail_table", ".cw-section.detail_information")
 
 
 def _parse_vue_container(html_text: str) -> dict | None:
@@ -61,6 +67,7 @@ class CrowdWorksScraper(BaseScraper):
                 seen.add(job["external_id"])
                 new_this_page += 1
                 if job["external_id"] not in known:
+                    self._enrich_detail(job)      # full job body (listing only has a digest)
                     self._enrich_employer(job)
                 jobs.append(job)
                 if len(jobs) >= max_jobs:
@@ -115,7 +122,8 @@ class CrowdWorksScraper(BaseScraper):
             "external_id": jid,
             "url": f"https://crowdworks.jp/public/jobs/{jid}",
             "title": jo.get("title"),
-            "description": description,
+            "description": description,          # replaced with full body by _enrich_detail
+            "description_digest": description,   # the short listing preview, always kept
             "posted_at": jo.get("last_released_at"),
             "expires_on": jo.get("expired_on"),
             "type": "hourly" if hourly else "fixed",
@@ -130,6 +138,47 @@ class CrowdWorksScraper(BaseScraper):
             "scraped_at": self._now_iso(),
             "raw": o,
         }
+
+    def _enrich_detail(self, job: dict) -> None:
+        """Fetch the job detail page and replace the short listing digest with the
+        full job body, re-mining it for any client website/email/handle.
+
+        Called only for jobs we have not stored before, so the extra request is
+        paid once per job, never on re-scrapes.
+        """
+        jid = job["external_id"]
+        try:
+            html_text = self.get_text(f"https://crowdworks.jp/public/jobs/{jid}")
+        except Exception as err:  # noqa: BLE001 - detail failure must not drop the job
+            print(f"    [{self.name}] detail fetch failed for {jid}: {err}")
+            return
+
+        soup = BeautifulSoup(html_text, "lxml")
+        for tag in soup(["script", "style", "noscript"]):
+            tag.decompose()
+
+        el = None
+        for sel in _DETAIL_SELECTORS:
+            el = soup.select_one(sel)
+            if el:
+                break
+        if el is None:
+            return                              # keep the digest already in place
+
+        body = el.get_text("\n", strip=True)
+        if not body or len(body) <= len(job.get("description") or ""):
+            return                              # nothing richer than the digest
+
+        job["description"] = body
+
+        # re-mine the full body; merge anything new into the client block
+        mined = mine_description(body)
+        c = job["client"]
+        for key in ("emails_in_text", "websites_in_text"):
+            c[key] = sorted(set(c.get(key, [])) | set(mined.get(key, [])))
+        handles = mined.get("handles_in_text") or {}
+        if handles:
+            c.setdefault("handles_in_text", {}).update(handles)
 
     def _enrich_employer(self, job: dict) -> None:
         uid = job["client"].get("user_id")

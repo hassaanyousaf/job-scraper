@@ -1,8 +1,124 @@
 {
   "portal": "freelancermap",
-  "last_run": "2026-12-31T20:00:06.346154+00:00",
-  "job_count": 22,
+  "last_run": "2027-01-01T10:29:29.461126+00:00",
+  "job_count": 26,
   "jobs": [
+    {
+      "portal": "freelancermap",
+      "external_id": "senior-security-architect-azure-aws-data-3090476",
+      "url": "https://www.freelancermap.com/project/senior-security-architect-azure-aws-data-3090476",
+      "title": "Senior Security Architect - Azure/AWS/Data",
+      "description": null,
+      "posted_at": null,
+      "posted_relative": "08:58",
+      "valid_through": null,
+      "type": "Freelance",
+      "work_setting": "On-site",
+      "starts": "Jan 27",
+      "salary": null,
+      "location": "Not Specified,, United Kingdom",
+      "skills": [],
+      "categories": [
+        "web-and-software-development"
+      ],
+      "client": {
+        "company_name": "Layer7",
+        "is_company": true,
+        "country": "United Kingdom",
+        "emails_in_text": [],
+        "websites_in_text": [],
+        "handles_in_text": {}
+      },
+      "scraped_at": "2027-01-01T10:29:29.431686+00:00",
+      "raw": null
+    },
+    {
+      "portal": "freelancermap",
+      "external_id": "sap-integrations-architect",
+      "url": "https://www.freelancermap.com/project/sap-integrations-architect",
+      "title": "SAP Integrations Architect",
+      "description": null,
+      "posted_at": null,
+      "posted_relative": "30.12.2026",
+      "valid_through": null,
+      "type": "Permanent",
+      "work_setting": "100%remote",
+      "starts": null,
+      "salary": null,
+      "location": ".,, Brazil",
+      "skills": [],
+      "categories": [
+        "web-and-software-development"
+      ],
+      "client": {
+        "company_name": "WES",
+        "is_company": true,
+        "country": "Brazil",
+        "emails_in_text": [],
+        "websites_in_text": [],
+        "handles_in_text": {}
+      },
+      "scraped_at": "2027-01-01T10:29:29.458289+00:00",
+      "raw": null
+    },
+    {
+      "portal": "freelancermap",
+      "external_id": "azure-integration-engineer-kafka-6-month-contract-london",
+      "url": "https://www.freelancermap.com/project/azure-integration-engineer-kafka-6-month-contract-london",
+      "title": "Azure Integration Engineer - Kafka | 6-Month Contract | London",
+      "description": null,
+      "posted_at": null,
+      "posted_relative": "30.12.2026",
+      "valid_through": null,
+      "type": "Freelance",
+      "work_setting": "On-site",
+      "starts": "ASAP",
+      "salary": null,
+      "location": "London,, United Kingdom",
+      "skills": [],
+      "categories": [
+        "web-and-software-development"
+      ],
+      "client": {
+        "company_name": "Strike IT Services",
+        "is_company": true,
+        "country": "United Kingdom",
+        "emails_in_text": [],
+        "websites_in_text": [],
+        "handles_in_text": {}
+      },
+      "scraped_at": "2027-01-01T10:29:29.459504+00:00",
+      "raw": null
+    },
+    {
+      "portal": "freelancermap",
+      "external_id": "senior-webmethods-expert-w-m-d",
+      "url": "https://www.freelancermap.com/project/senior-webmethods-expert-w-m-d",
+      "title": "Senior webMethods Expert (w/m/d)",
+      "description": null,
+      "posted_at": null,
+      "posted_relative": "30.12.2026",
+      "valid_through": null,
+      "type": "Freelance",
+      "work_setting": "100%remote",
+      "starts": null,
+      "salary": null,
+      "location": "Prag,, Czech Republic",
+      "skills": [],
+      "categories": [
+        "web-and-software-development"
+      ],
+      "client": {
+        "company_name": "apsa",
+        "is_company": true,
+        "country": "Czech Republic",
+        "emails_in_text": [],
+        "websites_in_text": [],
+        "handles_in_text": {}
+      },
+      "scraped_at": "2027-01-01T07:28:31.153108+00:00",
+      "raw": null
+    },
     {
       "portal": "freelancermap",
       "external_id": "dynamics-365-f-und-o-functional-consultant-hybrid-3090468",
@@ -10,7 +126,7 @@
       "title": "Dynamics 365 F&O Functional Consultant, Hybrid",
       "description": null,
       "posted_at": null,
-      "posted_relative": "20:35",
+      "posted_relative": "31.12.2026",
       "valid_through": null,
       "type": "Agency contract (e.g. ANÜ)",
       "work_setting": "On-site",
@@ -29,7 +145,7 @@
         "websites_in_text": [],
         "handles_in_text": {}
       },
-      "scraped_at": "2026-12-31T20:00:06.307999+00:00",
+      "scraped_at": "2027-01-01T10:29:29.432994+00:00",
       "raw": null
     },
     {
@@ -39,7 +155,7 @@
       "title": "Technical Security Architect - DV Cleared",
       "description": null,
       "posted_at": null,
-      "posted_relative": "20:35",
+      "posted_relative": "31.12.2026",
       "valid_through": null,
       "type": "Freelance",
       "work_setting": "On-site",
@@ -58,7 +174,7 @@
         "websites_in_text": [],
         "handles_in_text": {}
       },
-      "scraped_at": "2026-12-31T20:00:06.309740+00:00",
+      "scraped_at": "2027-01-01T10:29:29.434211+00:00",
       "raw": null
     },
     {
@@ -68,7 +184,7 @@
       "title": "Senior Front-Office UI Developer (React/TypeScript/RxJS) - Electronic Trading",
       "description": null,
       "posted_at": null,
-      "posted_relative": "16:26",
+      "posted_relative": "31.12.2026",
       "valid_through": null,
       "type": "Freelance",
       "work_setting": "On-site",
@@ -87,7 +203,7 @@
         "websites_in_text": [],
         "handles_in_text": {}
       },
-      "scraped_at": "2026-12-31T20:00:06.319804+00:00",
+      "scraped_at": "2027-01-01T10:29:29.441718+00:00",
       "raw": null
     },
     {
@@ -97,7 +213,7 @@
       "title": "Full Stack Developer (Ruby/Python/IAC)",
       "description": null,
       "posted_at": null,
-      "posted_relative": "15:24",
+      "posted_relative": "31.12.2026",
       "valid_through": null,
       "type": "Freelance",
       "work_setting": "On-site",
@@ -116,7 +232,7 @@
         "websites_in_text": [],
         "handles_in_text": {}
       },
-      "scraped_at": "2026-12-31T20:00:06.321790+00:00",
+      "scraped_at": "2027-01-01T10:29:29.443398+00:00",
       "raw": null
     },
     {
@@ -126,7 +242,7 @@
       "title": "Linux and Distributed Filesystems Engineer",
       "description": null,
       "posted_at": null,
-      "posted_relative": "13:20",
+      "posted_relative": "31.12.2026",
       "valid_through": null,
       "type": "Freelance",
       "work_setting": "On-site",
@@ -145,7 +261,7 @@
         "websites_in_text": [],
         "handles_in_text": {}
       },
-      "scraped_at": "2026-12-31T20:00:06.323767+00:00",
+      "scraped_at": "2027-01-01T10:29:29.445081+00:00",
       "raw": null
     },
     {
@@ -155,7 +271,7 @@
       "title": "Active Directory Consultant",
       "description": null,
       "posted_at": null,
-      "posted_relative": "13:20",
+      "posted_relative": "31.12.2026",
       "valid_through": null,
       "type": "Agency contract (e.g. ANÜ)",
       "work_setting": "On-site",
@@ -174,7 +290,7 @@
         "websites_in_text": [],
         "handles_in_text": {}
       },
-      "scraped_at": "2026-12-31T20:00:06.331466+00:00",
+      "scraped_at": "2027-01-01T10:29:29.446599+00:00",
       "raw": null
     },
     {
@@ -184,7 +300,7 @@
       "title": "FEL270110P7A1: IT Team Lead Private Cloud Operations (Kubernetes, SRE, ITSM)",
       "description": null,
       "posted_at": null,
-      "posted_relative": "12:05",
+      "posted_relative": "31.12.2026",
       "valid_through": null,
       "type": "Freelance",
       "work_setting": "60%remote",
@@ -203,7 +319,7 @@
         "websites_in_text": [],
         "handles_in_text": {}
       },
-      "scraped_at": "2026-12-31T20:00:06.333503+00:00",
+      "scraped_at": "2027-01-01T10:29:29.447831+00:00",
       "raw": null
     },
     {
@@ -213,7 +329,7 @@
       "title": "SAP HR/Payroll Expert",
       "description": null,
       "posted_at": null,
-      "posted_relative": "11:16",
+      "posted_relative": "31.12.2026",
       "valid_through": null,
       "type": "Freelance",
       "work_setting": "On-site",
@@ -232,7 +348,7 @@
         "websites_in_text": [],
         "handles_in_text": {}
       },
-      "scraped_at": "2026-12-31T20:00:06.334793+00:00",
+      "scraped_at": "2027-01-01T10:29:29.449479+00:00",
       "raw": null
     },
     {
@@ -242,7 +358,7 @@
       "title": "AWS DevOps Engineer - UK Pub Sector - ACTIVE SC CLEARANCE - Outside IR35",
       "description": null,
       "posted_at": null,
-      "posted_relative": "09:12",
+      "posted_relative": "31.12.2026",
       "valid_through": null,
       "type": "Freelance",
       "work_setting": "On-site",
@@ -261,7 +377,7 @@
         "websites_in_text": [],
         "handles_in_text": {}
       },
-      "scraped_at": "2026-12-31T20:00:06.336042+00:00",
+      "scraped_at": "2027-01-01T10:29:29.450865+00:00",
       "raw": null
     },
     {
@@ -271,7 +387,7 @@
       "title": "SAP SD Consultant (REMOTE) - GREEK SPEAKING",
       "description": null,
       "posted_at": null,
-      "posted_relative": "09:12",
+      "posted_relative": "31.12.2026",
       "valid_through": null,
       "type": "Freelance",
       "work_setting": "On-site",
@@ -290,7 +406,7 @@
         "websites_in_text": [],
         "handles_in_text": {}
       },
-      "scraped_at": "2026-12-31T20:00:06.337264+00:00",
+      "scraped_at": "2027-01-01T10:29:29.452073+00:00",
       "raw": null
     },
     {
@@ -319,7 +435,7 @@
         "websites_in_text": [],
         "handles_in_text": {}
       },
-      "scraped_at": "2026-12-31T20:00:06.338519+00:00",
+      "scraped_at": "2027-01-01T10:29:29.453282+00:00",
       "raw": null
     },
     {
@@ -348,7 +464,7 @@
         "websites_in_text": [],
         "handles_in_text": {}
       },
-      "scraped_at": "2026-12-31T20:00:06.342137+00:00",
+      "scraped_at": "2027-01-01T10:29:29.454479+00:00",
       "raw": null
     },
     {
@@ -377,7 +493,7 @@
         "websites_in_text": [],
         "handles_in_text": {}
       },
-      "scraped_at": "2026-12-31T20:00:06.343254+00:00",
+      "scraped_at": "2027-01-01T10:29:29.455680+00:00",
       "raw": null
     },
     {
@@ -406,7 +522,7 @@
         "websites_in_text": [],
         "handles_in_text": {}
       },
-      "scraped_at": "2026-12-31T20:00:06.344343+00:00",
+      "scraped_at": "2027-01-01T10:29:29.456892+00:00",
       "raw": null
     },
     {
@@ -416,7 +532,7 @@
       "title": "Security Assurance Architect - DV Cleared",
       "description": null,
       "posted_at": null,
-      "posted_relative": "19:33",
+      "posted_relative": "31.12.2026",
       "valid_through": null,
       "type": "Freelance",
       "work_setting": "On-site",
@@ -435,7 +551,7 @@
         "websites_in_text": [],
         "handles_in_text": {}
       },
-      "scraped_at": "2026-12-31T20:00:06.311423+00:00",
+      "scraped_at": "2027-01-01T10:29:29.435410+00:00",
       "raw": null
     },
     {
@@ -445,7 +561,7 @@
       "title": "Security Engineer - DV Cleared",
       "description": null,
       "posted_at": null,
-      "posted_relative": "19:33",
+      "posted_relative": "31.12.2026",
       "valid_through": null,
       "type": "Freelance",
       "work_setting": "On-site",
@@ -464,7 +580,7 @@
         "websites_in_text": [],
         "handles_in_text": {}
       },
-      "scraped_at": "2026-12-31T20:00:06.313107+00:00",
+      "scraped_at": "2027-01-01T10:29:29.436606+00:00",
       "raw": null
     },
     {
@@ -474,7 +590,7 @@
       "title": "Content Writer",
       "description": null,
       "posted_at": null,
-      "posted_relative": "17:29",
+      "posted_relative": "31.12.2026",
       "valid_through": null,
       "type": "Freelance",
       "work_setting": "On-site",
@@ -493,7 +609,7 @@
         "websites_in_text": [],
         "handles_in_text": {}
       },
-      "scraped_at": "2026-12-31T20:00:06.314787+00:00",
+      "scraped_at": "2027-01-01T10:29:29.437793+00:00",
       "raw": null
     },
     {
@@ -503,7 +619,7 @@
       "title": "Pega Programme Delivery Consultant",
       "description": null,
       "posted_at": null,
-      "posted_relative": "16:26",
+      "posted_relative": "31.12.2026",
       "valid_through": null,
       "type": "Freelance",
       "work_setting": "On-site",
@@ -522,7 +638,7 @@
         "websites_in_text": [],
         "handles_in_text": {}
       },
-      "scraped_at": "2026-12-31T20:00:06.316452+00:00",
+      "scraped_at": "2027-01-01T10:29:29.438974+00:00",
       "raw": null
     },
     {
@@ -532,7 +648,7 @@
       "title": "Software Developer - Mathematical modelling, SC Cleared, Hybrid",
       "description": null,
       "posted_at": null,
-      "posted_relative": "16:26",
+      "posted_relative": "31.12.2026",
       "valid_through": null,
       "type": "Freelance",
       "work_setting": "On-site",
@@ -551,7 +667,7 @@
         "websites_in_text": [],
         "handles_in_text": {}
       },
-      "scraped_at": "2026-12-31T20:00:06.318121+00:00",
+      "scraped_at": "2027-01-01T10:29:29.440319+00:00",
       "raw": null
     },
     {

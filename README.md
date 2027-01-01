@@ -104,9 +104,12 @@ workers would start multiple scrape loops writing the same files.
 ### The scraper loop (round-robin)
 
 Hits one portal, waits `SCHEDULE_STAGGER_SECONDS` (default 10), hits the next,
-and cycles through all portals forever. With 5 portals and a 10s stagger, each
-portal is refreshed about every 50s. Every request goes through the proxy in
-`.env`. An error on one portal is logged and the rotation continues.
+and cycles through all portals. After a full rotation (every portal hit once) it
+rests `SCHEDULE_ROTATION_PAUSE_SECONDS` (default 600 = 10 min) before the next
+rotation. With 6 portals, a 10s stagger and a 600s pause, each portal is
+refreshed about once every ~11 min. Set the pause to `0` to rotate continuously.
+Both are overridable in `.env`. Every request goes through the proxy in `.env`.
+An error on one portal is logged and the rotation continues.
 
 Each hit: pull the newest N jobs for that portal → de-dup into `data/<portal>.json`.
 Any website or email disclosed inside a job is captured by the scrapers and
@@ -123,6 +126,7 @@ If you ever want the scrape loop *without* the API:
 ```bash
 .venv\Scripts\python run_scheduler.py               # round-robin, forever
 .venv\Scripts\python run_scheduler.py --stagger 10  # seconds between portals
+.venv\Scripts\python run_scheduler.py --pause 600   # seconds to rest after each rotation
 .venv\Scripts\python run_scheduler.py --once        # one full rotation then exit
 ```
 

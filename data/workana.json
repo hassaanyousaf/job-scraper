@@ -1,7 +1,7 @@
 {
   "portal": "workana",
-  "last_run": "2026-12-31T20:00:42.761381+00:00",
-  "job_count": 62,
+  "last_run": "2027-01-01T10:30:05.490610+00:00",
+  "job_count": 63,
   "jobs": [
     {
       "portal": "workana",
@@ -10,7 +10,7 @@
       "title": "Online Storefront & Digital Catalog for Canva Templates & Data Entry",
       "description": "We are looking for an experienced web developer to build a modern, clean online storefront and digital template catalog for a creative studio selling editable Canva templates alongside custom design and writing services.<br/>\n<br/>\nProject Scope and Features:<br/>\n- Catalog &amp; Filtering: Well-structured catalog with category filtering for resumes/CVs, certificates, posters, and study planners.<br/>\n- Product Previews: Customer preview galleries to inspect template pages before purchasing.<br/>\n- Payments: Seamless checkout with instant payment confirmation.<br/>\n- Automated Delivery: Immediate post-purchase delivery of shareable Canva template links and downloadable PDF guides via email and user dashboard.<br/>\n- Custom Services: Inquiry and ordering flow for tailored graphic design and copywriting services.<br/>\n- Responsive Design: Optimized performance across desktop, tablet, and mobile devices.<br/>\n<br/>\nDeliverables:<br/>\n- Complete functional storefront and catalog setup.<br/>\n- Integrated payment gateway and automated digital fulfillment system.<br/>\n- Basic administrative documentation for managing products and orders.<br/>\n<br/>\nPlease share previous examples of digital download or e-commerce websites you have built.<br /><br />Category: <strong>IT &amp; Programming</strong><br />Subcategory: <strong>E-commerce</strong><br />What is the scope of the project?: <strong>Small change or bug</strong><br />",
       "posted_at": null,
-      "posted_relative": "Published: 19 hours ago",
+      "posted_relative": "Published: Yesterday",
       "type": "fixed",
       "budget": "USD 50 - 100",
       "currency": null,
@@ -24,7 +24,7 @@
       "categories": [
         "it-programming"
       ],
-      "bid_count": 25,
+      "bid_count": 26,
       "is_urgent": false,
       "deadline": null,
       "client": {
@@ -38,7 +38,7 @@
         "websites_in_text": [],
         "handles_in_text": {}
       },
-      "scraped_at": "2026-12-31T20:00:35.818094+00:00",
+      "scraped_at": "2027-01-01T10:29:58.682523+00:00",
       "raw": {
         "slug": "online-storefront-digital-catalog-for-canva-templates-data-entry",
         "title": "<a href=\"/job/online-storefront-digital-catalog-for-canva-templates-data-entry\" target=\"_blank\" rel=\"noopener\"><span title=\"Online Storefront &amp; Digital Catalog for Canva Templates &amp; Data Entry\">Online Storefront &amp; Digital Catalog for Canva Templates &amp; Data Entry</span></a>",
@@ -49,7 +49,7 @@
         "deadline": null,
         "deadlineValue": "",
         "isSearchFeatured": false,
-        "postedDate": "19 hours ago",
+        "postedDate": "Yesterday",
         "lastEmployerMessage": null,
         "isUrgent": false,
         "projectClientPlanLabel": null,
@@ -119,8 +119,8 @@
           },
           "callbackRoute": null
         },
-        "publishedDate": "Published: 19 hours ago",
-        "totalBids": "Bids: 25",
+        "publishedDate": "Published: Yesterday",
+        "totalBids": "Bids: 26",
         "country": "<a href=\"/jobs?country=MM\"><img src=\"https://cf.wkncdn.com/static/assets/build/img/blank.4f4e80a62.gif\" class=\"flag flag-mm\" title=\"Myanmar\" loading=\"lazy\" alt=\"Myanmar\" /></a><span class=\"country-name\" itemtype=\"http://data-vocabulary.org/Address\"><a href=\"/jobs?country=MM\">Myanmar</a></span>",
         "popoverContent": "<h4><strong>B. G.</strong></h4><p>To find out more about this client, <a href=\"https://www.workana.com/login\" class=\"text-underline skyblue\" rel=\"nofollow\">log into Workana</a>.</p>"
       }
@@ -132,7 +132,7 @@
       "title": "Lead Generation Website for Home Consulting Services",
       "description": "We are looking for a skilled web developer or web designer to build an attractive, professional website for a home consulting business. The primary objective of the site is to showcase services and convert visitors into qualified leads and inquiries.<br/>\n<br/>\nKey requirements and deliverables:<br/>\n- Design and development of a modern, responsive website that looks great on mobile, tablet, and desktop devices.<br/>\n- Clear presentation of consulting services, value proposition, and client benefits.<br/>\n- Lead capture mechanisms, including user-friendly contact forms, call-to-action buttons, and inquiry tracking.<br/>\n- Basic SEO setup to ensure good visibility on search engines.<br/>\n- Fast loading speeds and solid performance.<br/>\n- Integration of basic tracking to monitor lead conversions.<br/>\n<br/>\nPlease share your portfolio with relevant examples of business websites or lead generation landing pages you have completed in your proposal.<br /><br />Category: <strong>IT &amp; Programming</strong><br />Subcategory: <strong>Web development</strong><br />What is the scope of the project?: <strong>Create a new custom site</strong><br />",
       "posted_at": null,
-      "posted_relative": "Published: 21 hours ago",
+      "posted_relative": "Published: Yesterday",
       "type": "fixed",
       "budget": "USD 250 - 500",
       "currency": null,
@@ -145,7 +145,7 @@
       "categories": [
         "it-programming"
       ],
-      "bid_count": 94,
+      "bid_count": 99,
       "is_urgent": false,
       "deadline": null,
       "client": {
@@ -159,7 +159,7 @@
         "websites_in_text": [],
         "handles_in_text": {}
       },
-      "scraped_at": "2026-12-31T20:00:35.822497+00:00",
+      "scraped_at": "2027-01-01T10:29:58.693325+00:00",
       "raw": {
         "slug": "lead-generation-website-for-home-consulting-services",
         "title": "<a href=\"/job/lead-generation-website-for-home-consulting-services\" target=\"_blank\" rel=\"noopener\"><span title=\"Lead Generation Website for Home Consulting Services\">Lead Generation Website for Home Consulting Services</span></a>",
@@ -170,7 +170,7 @@
         "deadline": null,
         "deadlineValue": "",
         "isSearchFeatured": false,
-        "postedDate": "21 hours ago",
+        "postedDate": "Yesterday",
         "lastEmployerMessage": null,
         "isUrgent": false,
         "projectClientPlanLabel": null,
@@ -234,8 +234,8 @@
           },
           "callbackRoute": null
         },
-        "publishedDate": "Published: 21 hours ago",
-        "totalBids": "Bids: 94",
+        "publishedDate": "Published: Yesterday",
+        "totalBids": "Bids: 99",
         "country": "<a href=\"/jobs?country=BR\"><img src=\"https://cf.wkncdn.com/static/assets/build/img/blank.4f4e80a62.gif\" class=\"flag flag-br\" title=\"Brazil\" loading=\"lazy\" alt=\"Brazil\" /></a><span class=\"country-name\" itemtype=\"http://data-vocabulary.org/Address\"><a href=\"/jobs?country=BR\">Brazil</a></span>",
         "popoverContent": "<h4><strong>W. F. C. R.</strong></h4><p>To find out more about this client, <a href=\"https://www.workana.com/login\" class=\"text-underline skyblue\" rel=\"nofollow\">log into Workana</a>.</p>"
       }
@@ -247,7 +247,7 @@
       "title": "Senior Developer for Code Development and Technical Review (full st...",
       "description": "We are seeking an experienced developer to join our team on an ongoing basis for writing and reviewing code. The ideal candidate must have a solid professional background in software development and be comfortable evaluating technical implementations.<br/>\n<br/>\nKey Responsibilities:<br/>\n- Write, debug, and review code in Java and HTML.<br/>\n- Perform code quality assessments and technical reviews.<br/>\n- Ensure adherence to best coding practices and quality standards.<br/>\n- Collaborate effectively to resolve technical issues and deliver reliable solutions.<br/>\n<br/>\nRequirements:<br/>\n- Proven professional experience in software engineering.<br/>\n- Proficiency in ai agent coing<br/>\n- Strong analytical skills and attention to detail.<br/>\n- Minimum 5 years of expericence<br/>\n<br/>\nAvailability:<br/>\n- Approximately 20 hours per week.<br /><br />Category: <strong>IT &amp; Programming</strong><br />Subcategory: <strong>Web development</strong><br />What is the scope of the project?: <strong>Medium-sized change</strong><br />",
       "posted_at": null,
-      "posted_relative": "Published: Yesterday",
+      "posted_relative": "Published: 2 days ago",
       "type": "hourly",
       "budget": "USD 15 - 45 / hour",
       "currency": null,
@@ -258,7 +258,7 @@
       "categories": [
         "it-programming"
       ],
-      "bid_count": 62,
+      "bid_count": 64,
       "is_urgent": false,
       "deadline": null,
       "client": {
@@ -272,7 +272,7 @@
         "websites_in_text": [],
         "handles_in_text": {}
       },
-      "scraped_at": "2026-12-31T20:00:35.828057+00:00",
+      "scraped_at": "2027-01-01T10:29:58.701207+00:00",
       "raw": {
         "slug": "senior-developer-for-code-development-and-technical-review-full-stack",
         "title": "<a href=\"/job/senior-developer-for-code-development-and-technical-review-full-stack\" target=\"_blank\" rel=\"noopener\"><span title=\"Senior Developer for Code Development and Technical Review (full stack)\">Senior Developer for Code Development and Technical Review (full st...</span></a>",
@@ -283,8 +283,8 @@
         "deadline": null,
         "deadlineValue": "",
         "isSearchFeatured": false,
-        "postedDate": "Yesterday",
-        "lastEmployerMessage": "8 hours ago",
+        "postedDate": "2 days ago",
+        "lastEmployerMessage": "23 hours ago",
         "isUrgent": false,
         "projectClientPlanLabel": null,
         "showMainDetails": true,
@@ -335,8 +335,8 @@
           },
           "callbackRoute": null
         },
-        "publishedDate": "Published: Yesterday",
-        "totalBids": "Bids: 62",
+        "publishedDate": "Published: 2 days ago",
+        "totalBids": "Bids: 64",
         "country": "<a href=\"/jobs?country=CA\"><img src=\"https://cf.wkncdn.com/static/assets/build/img/blank.4f4e80a62.gif\" class=\"flag flag-ca\" title=\"Canada\" loading=\"lazy\" alt=\"Canada\" /></a><span class=\"country-name\" itemtype=\"http://data-vocabulary.org/Address\"><a href=\"/jobs?country=CA\">Canada</a></span>",
         "popoverContent": "<h4><strong>M. K.</strong></h4><p>To find out more about this client, <a href=\"https://www.workana.com/login\" class=\"text-underline skyblue\" rel=\"nofollow\">log into Workana</a>.</p>"
       }
@@ -348,7 +348,7 @@
       "title": "Automation to Retrieve and Organize Omie Sales Order Documents",
       "description": "We are looking for an experienced developer to build an automated workflow that connects to the Omie erp api to retrieve and organize sales order documents.<br/>\n<br/>\nKey Responsibilities and Requirements:<br/>\n- Integrate with Omie api using api credentials/app keys.<br/>\n- Query and retrieve sales orders based on status, dates, or specific filters.<br/>\n- Download associated order documents and invoices (such as PDFs, XMLs, or related attachments).<br/>\n- Organize files systematically into designated cloud storage (e.g., Google Drive, OneDrive, AWS S3, or local directories) following a structured naming and folder hierarchy (by date, customer, order ID, etc.).<br/>\n- Implement error handling, duplicate prevention, and execution logging.<br/>\n- Provide clear documentation on setup, configuration, and scheduled execution (cron job, cloud function, or webhook).<br/>\n<br/>\nPlease outline your experience with Omie erp or similar erp integrations, your preferred technology stack (python, <a href=\"http://node.js\" target=\"_blank\" class=\"js-check-for-external\" rel=\"nofollow noopener\">node.js</a>, etc.), And an estimated timeframe for delivery.<br /><br />Category: <strong>IT &amp; Programming</strong><br />Subcategory: <strong>Web development</strong><br />What is the scope of the project?: <strong>Medium-sized change</strong><br />",
       "posted_at": null,
-      "posted_relative": "Published: Yesterday",
+      "posted_relative": "Published: 2 days ago",
       "type": "fixed",
       "budget": "USD 100 - 250",
       "currency": null,
@@ -365,7 +365,7 @@
       "categories": [
         "it-programming"
       ],
-      "bid_count": 102,
+      "bid_count": 104,
       "is_urgent": false,
       "deadline": null,
       "client": {
@@ -379,7 +379,7 @@
         "websites_in_text": [],
         "handles_in_text": {}
       },
-      "scraped_at": "2026-12-31T20:00:35.834364+00:00",
+      "scraped_at": "2027-01-01T10:29:58.710955+00:00",
       "raw": {
         "slug": "automation-to-retrieve-and-organize-omie-sales-order-documents",
         "title": "<a href=\"/job/automation-to-retrieve-and-organize-omie-sales-order-documents\" target=\"_blank\" rel=\"noopener\"><span title=\"Automation to Retrieve and Organize Omie Sales Order Documents\">Automation to Retrieve and Organize Omie Sales Order Documents</span></a>",
@@ -390,7 +390,7 @@
         "deadline": null,
         "deadlineValue": "",
         "isSearchFeatured": false,
-        "postedDate": "Yesterday",
+        "postedDate": "2 days ago",
         "lastEmployerMessage": null,
         "isUrgent": false,
         "projectClientPlanLabel": null,
@@ -478,8 +478,8 @@
           },
           "callbackRoute": null
         },
-        "publishedDate": "Published: Yesterday",
-        "totalBids": "Bids: 102",
+        "publishedDate": "Published: 2 days ago",
+        "totalBids": "Bids: 104",
         "country": "<a href=\"/jobs?country=BR\"><img src=\"https://cf.wkncdn.com/static/assets/build/img/blank.4f4e80a62.gif\" class=\"flag flag-br\" title=\"Brazil\" loading=\"lazy\" alt=\"Brazil\" /></a><span class=\"country-name\" itemtype=\"http://data-vocabulary.org/Address\"><a href=\"/jobs?country=BR\">Brazil</a></span>",
         "popoverContent": "<h4><strong>C. G.</strong></h4><p>To find out more about this client, <a href=\"https://www.workana.com/login\" class=\"text-underline skyblue\" rel=\"nofollow\">log into Workana</a>.</p>"
       }
@@ -491,7 +491,7 @@
       "title": "Ai Assistant and Knowledge Base for Totvs Protheus Sigaeec",
       "description": "We are looking for an experienced AI Software Engineer or small development team to design and build an ai-powered assistant tailored for professionals working with totvs protheus easy comex (sigaeec).<br/>\n<br/>\nThe goal of this project is to create a robust, user-friendly platform that assists foreign trade (comex) specialists, erp consultants, and operational support teams in their day-to-day activities.<br/>\n<br/>\nKey components and requirements of the solution:<br/>\n- Conversational AI Assistant: Capable of interpreting complex functional and technical questions regarding TOTVS Protheus SIGAEEC workflows and providing accurate, context-aware responses.<br/>\n- Searchable Knowledge Base: Ingestion and structured indexing of documentation, routines, error codes, and operational guidelines to power retrieval-augmented generation (RAG) or similar intelligent search.<br/>\n- Task and Workflow Management: Basic task management capabilities to help users track, organize, and resolve daily foreign trade processes and support tickets.<br/>\n- System Integration Readiness: Clear API architecture that can integrate or synchronize with knowledge repositories and operational tools.<br/>\n<br/>\nRequired Qualifications:<br/>\n- Proven background in developing ai applications, llm fine-tuning or rag pipelines, and conversational interfaces.<br/>\n- Strong proficiency in modern backend stacks (Python, <a href=\"http://Node.js)\" target=\"_blank\" class=\"js-check-for-external\" rel=\"nofollow noopener\">Node.js)</a> and database/vector search technologies.<br/>\n- Previous experience or familiarity with TOTVS Protheus (specifically Easy Comex / SIGAEEC) and foreign trade processes is highly advantageous.<br/>\n<br/>\nPlease share your portfolio with relevant AI products, along with your proposed architectural approach and estimated timeline.<br /><br />Category: <strong>IT &amp; Programming</strong><br />Subcategory: <strong>Artificial Intelligence</strong><br />Project size: <strong>Large</strong><br />",
       "posted_at": null,
-      "posted_relative": "Published: Yesterday",
+      "posted_relative": "Published: 2 days ago",
       "type": "fixed",
       "budget": "USD 100 - 250",
       "currency": null,
@@ -507,7 +507,7 @@
       "categories": [
         "it-programming"
       ],
-      "bid_count": 48,
+      "bid_count": 49,
       "is_urgent": false,
       "deadline": null,
       "client": {
@@ -521,7 +521,7 @@
         "websites_in_text": [],
         "handles_in_text": {}
       },
-      "scraped_at": "2026-12-31T20:00:35.839487+00:00",
+      "scraped_at": "2027-01-01T10:29:58.720763+00:00",
       "raw": {
         "slug": "ai-assistant-and-knowledge-base-for-totvs-protheus-sigaeec",
         "title": "<a href=\"/job/ai-assistant-and-knowledge-base-for-totvs-protheus-sigaeec\" target=\"_blank\" rel=\"noopener\"><span title=\"Ai Assistant and Knowledge Base for Totvs Protheus Sigaeec\">Ai Assistant and Knowledge Base for Totvs Protheus Sigaeec</span></a>",
@@ -532,7 +532,7 @@
         "deadline": null,
         "deadlineValue": "",
         "isSearchFeatured": false,
-        "postedDate": "Yesterday",
+        "postedDate": "2 days ago",
         "lastEmployerMessage": null,
         "isUrgent": false,
         "projectClientPlanLabel": null,
@@ -614,8 +614,8 @@
           },
           "callbackRoute": null
         },
-        "publishedDate": "Published: Yesterday",
-        "totalBids": "Bids: 48",
+        "publishedDate": "Published: 2 days ago",
+        "totalBids": "Bids: 49",
         "country": "<a href=\"/jobs?country=BR\"><img src=\"https://cf.wkncdn.com/static/assets/build/img/blank.4f4e80a62.gif\" class=\"flag flag-br\" title=\"Brazil\" loading=\"lazy\" alt=\"Brazil\" /></a><span class=\"country-name\" itemtype=\"http://data-vocabulary.org/Address\"><a href=\"/jobs?country=BR\">Brazil</a></span>",
         "popoverContent": "<h4><strong>M. V.</strong></h4><p>To find out more about this client, <a href=\"https://www.workana.com/login\" class=\"text-underline skyblue\" rel=\"nofollow\">log into Workana</a>.</p>"
       }
@@ -902,7 +902,7 @@
         ],
         "handles_in_text": {}
       },
-      "scraped_at": "2026-12-31T20:00:36.777338+00:00",
+      "scraped_at": "2027-01-01T10:29:59.460702+00:00",
       "raw": {
         "slug": "developer-ai-assisted-web-mobile-app-building-full-time-20-hr",
         "title": "<a href=\"/job/developer-ai-assisted-web-mobile-app-building-full-time-20-hr\" target=\"_blank\" rel=\"noopener\"><span title=\"Full-Stack Developer: Ship Ai-Built Web &amp; Mobile Apps with Next.js (Full-Time, $20–25/hr)\">Full-Stack Developer: Ship Ai-Built Web &amp; Mobile Apps with Next.js ...</span></a>",
@@ -1072,7 +1072,7 @@
         "websites_in_text": [],
         "handles_in_text": {}
       },
-      "scraped_at": "2026-12-31T20:00:36.778762+00:00",
+      "scraped_at": "2027-01-01T10:29:59.466847+00:00",
       "raw": {
         "slug": "frontend-software-engineer-to-join-engineering-team",
         "title": "<a href=\"/job/frontend-software-engineer-to-join-engineering-team\" target=\"_blank\" rel=\"noopener\"><span title=\"Frontend Software Engineer to Join Engineering Team\">Frontend Software Engineer to Join Engineering Team</span></a>",
@@ -1192,7 +1192,7 @@
         "websites_in_text": [],
         "handles_in_text": {}
       },
-      "scraped_at": "2026-12-31T20:00:36.780095+00:00",
+      "scraped_at": "2027-01-01T10:29:59.477258+00:00",
       "raw": {
         "slug": "remote-ai-training-and-data-annotation-contributors-wanted",
         "title": "<a href=\"/job/remote-ai-training-and-data-annotation-contributors-wanted\" target=\"_blank\" rel=\"noopener\"><span title=\"Remote Ai Training and Data Annotation Contributors Wanted\">Remote Ai Training and Data Annotation Contributors Wanted</span></a>",
@@ -1311,7 +1311,7 @@
         "websites_in_text": [],
         "handles_in_text": {}
       },
-      "scraped_at": "2026-12-31T20:00:36.781481+00:00",
+      "scraped_at": "2027-01-01T10:29:59.488387+00:00",
       "raw": {
         "slug": "custom-enterprise-management-platform-development-erp-system",
         "title": "<a href=\"/job/custom-enterprise-management-platform-development-erp-system\" target=\"_blank\" rel=\"noopener\"><span title=\"Custom Enterprise Management Platform Development (Erp System)\">Custom Enterprise Management Platform Development (Erp System)</span></a>",
@@ -1490,7 +1490,7 @@
         "websites_in_text": [],
         "handles_in_text": {}
       },
-      "scraped_at": "2026-12-31T20:00:36.782884+00:00",
+      "scraped_at": "2027-01-01T10:29:59.498045+00:00",
       "raw": {
         "slug": "build-a-brazilian-web-platform-for-splitting-boleto-payments-across-multiple-credit-cards",
         "title": "<a href=\"/job/build-a-brazilian-web-platform-for-splitting-boleto-payments-across-multiple-credit-cards\" target=\"_blank\" rel=\"noopener\"><span title=\"Build a Brazilian Web Platform for Splitting Boleto Payments Across Multiple Credit Cards\">Build a Brazilian Web Platform for Splitting Boleto Payments Across...</span></a>",
@@ -1861,7 +1861,7 @@
         "websites_in_text": [],
         "handles_in_text": {}
       },
-      "scraped_at": "2026-12-31T20:00:37.805162+00:00",
+      "scraped_at": "2027-01-01T10:30:00.458740+00:00",
       "raw": {
         "slug": "automate-social-media-and-messaging-responses-with-scheduling-integration",
         "title": "<a href=\"/job/automate-social-media-and-messaging-responses-with-scheduling-integration\" target=\"_blank\" rel=\"noopener\"><span title=\"Automate Social Media and Messaging Responses with Scheduling Integration\">Automate Social Media and Messaging Responses with Scheduling Integ...</span></a>",
@@ -1998,7 +1998,7 @@
         "websites_in_text": [],
         "handles_in_text": {}
       },
-      "scraped_at": "2026-12-31T20:00:37.809906+00:00",
+      "scraped_at": "2027-01-01T10:30:00.471249+00:00",
       "raw": {
         "slug": "development-of-haohanta-a-modern-multi-platform-house-hunting-application",
         "title": "<a href=\"/job/development-of-haohanta-a-modern-multi-platform-house-hunting-application\" target=\"_blank\" rel=\"noopener\"><span title=\"Development of Haohanta: A Modern Multi-Platform House-Hunting Application\">Development of Haohanta: A Modern Multi-Platform House-Hunting Appl...</span></a>",
@@ -2178,7 +2178,7 @@
         "websites_in_text": [],
         "handles_in_text": {}
       },
-      "scraped_at": "2026-12-31T20:00:37.816416+00:00",
+      "scraped_at": "2027-01-01T10:30:00.478311+00:00",
       "raw": {
         "slug": "expert-required-repair-40-000-smf-forum-attachment-paths-after-server-migration",
         "title": "<a href=\"/job/expert-required-repair-40-000-smf-forum-attachment-paths-after-server-migration\" target=\"_blank\" rel=\"noopener\"><span title=\"Expert Required: Repair 40,000+ Smf Forum Attachment Paths After Server Migration\">Expert Required: Repair 40,000+ Smf Forum Attachment Paths After Se...</span></a>",
@@ -2337,7 +2337,7 @@
         "websites_in_text": [],
         "handles_in_text": {}
       },
-      "scraped_at": "2026-12-31T20:00:37.821245+00:00",
+      "scraped_at": "2027-01-01T10:30:00.486483+00:00",
       "raw": {
         "slug": "development-of-a-secure-multi-tenant-web-platform-for-medical-and-dental-clinics",
         "title": "<a href=\"/job/development-of-a-secure-multi-tenant-web-platform-for-medical-and-dental-clinics\" target=\"_blank\" rel=\"noopener\"><span title=\"Development of a Secure Multi-Tenant Web Platform for Medical and Dental Clinics\">Development of a Secure Multi-Tenant Web Platform for Medical and D...</span></a>",
@@ -2544,7 +2544,7 @@
         "websites_in_text": [],
         "handles_in_text": {}
       },
-      "scraped_at": "2026-12-31T20:00:37.826099+00:00",
+      "scraped_at": "2027-01-01T10:30:00.491835+00:00",
       "raw": {
         "slug": "full-stack-tour-operator-platform-development-with-booking-admin-dashboard",
         "title": "<a href=\"/job/full-stack-tour-operator-platform-development-with-booking-admin-dashboard\" target=\"_blank\" rel=\"noopener\"><span title=\"Full-Stack Tour Operator Platform Development with Booking &amp; Admin Dashboard\">Full-Stack Tour Operator Platform Development with Booking &amp; Admin ...</span></a>",
@@ -2956,7 +2956,7 @@
         "websites_in_text": [],
         "handles_in_text": {}
       },
-      "scraped_at": "2026-12-31T20:00:38.641070+00:00",
+      "scraped_at": "2027-01-01T10:30:01.450088+00:00",
       "raw": {
         "slug": "shopify-dropshipping-e-commerce-site-development-for-home-decor-garden-and-fashion",
         "title": "<a href=\"/job/shopify-dropshipping-e-commerce-site-development-for-home-decor-garden-and-fashion\" target=\"_blank\" rel=\"noopener\"><span title=\"Shopify Dropshipping E-commerce Site Development for Home Decor, Garden, and Fashion\">Shopify Dropshipping E-commerce Site Development for Home Decor, Ga...</span></a>",
@@ -3063,7 +3063,7 @@
         "websites_in_text": [],
         "handles_in_text": {}
       },
-      "scraped_at": "2026-12-31T20:00:38.648587+00:00",
+      "scraped_at": "2027-01-01T10:30:01.456773+00:00",
       "raw": {
         "slug": "professional-personal-portfolio-website-development",
         "title": "<a href=\"/job/professional-personal-portfolio-website-development\" target=\"_blank\" rel=\"noopener\"><span title=\"Professional Personal Portfolio Website Development\">Professional Personal Portfolio Website Development</span></a>",
@@ -3202,7 +3202,7 @@
         "websites_in_text": [],
         "handles_in_text": {}
       },
-      "scraped_at": "2026-12-31T20:00:38.652987+00:00",
+      "scraped_at": "2027-01-01T10:30:01.464538+00:00",
       "raw": {
         "slug": "ai-powered-whatsapp-email-customer-support-automation",
         "title": "<a href=\"/job/ai-powered-whatsapp-email-customer-support-automation\" target=\"_blank\" rel=\"noopener\"><span title=\"Ai-Powered Whatsapp &amp; Email Customer Support Automation\">Ai-Powered Whatsapp &amp; Email Customer Support Automation</span></a>",
@@ -3325,7 +3325,7 @@
         "websites_in_text": [],
         "handles_in_text": {}
       },
-      "scraped_at": "2026-12-31T20:00:38.661851+00:00",
+      "scraped_at": "2027-01-01T10:30:01.472749+00:00",
       "raw": {
         "slug": "retail-wholesale-food-ordering-platform",
         "title": "<a href=\"/job/retail-wholesale-food-ordering-platform\" target=\"_blank\" rel=\"noopener\"><span title=\"Retail &amp; Wholesale Food Ordering Platform\">Retail &amp; Wholesale Food Ordering Platform</span></a>",
@@ -3497,7 +3497,7 @@
         ],
         "handles_in_text": {}
       },
-      "scraped_at": "2026-12-31T20:00:38.667784+00:00",
+      "scraped_at": "2027-01-01T10:30:01.509663+00:00",
       "raw": {
         "slug": "develop-an-ai-powered-whatsapp-business-chatbot-for-automated-customer-service",
         "title": "<a href=\"/job/develop-an-ai-powered-whatsapp-business-chatbot-for-automated-customer-service\" target=\"_blank\" rel=\"noopener\"><span title=\"Develop an Ai-Powered Whatsapp Business Chatbot for Automated Customer Service\">Develop an Ai-Powered Whatsapp Business Chatbot for Automated Custo...</span></a>",
@@ -3919,7 +3919,7 @@
         "websites_in_text": [],
         "handles_in_text": {}
       },
-      "scraped_at": "2026-12-31T20:00:39.780025+00:00",
+      "scraped_at": "2027-01-01T10:30:02.468409+00:00",
       "raw": {
         "slug": "experienced-android-reverse-engineer-for-kyc-face-liveness-analysis",
         "title": "<a href=\"/job/experienced-android-reverse-engineer-for-kyc-face-liveness-analysis\" target=\"_blank\" rel=\"noopener\"><span title=\"Experienced Android Reverse Engineer for Kyc &amp; Face Liveness Analysis\">Experienced Android Reverse Engineer for Kyc &amp; Face Liveness Analysis</span></a>",
@@ -4073,7 +4073,7 @@
         "websites_in_text": [],
         "handles_in_text": {}
       },
-      "scraped_at": "2026-12-31T20:00:39.785139+00:00",
+      "scraped_at": "2027-01-01T10:30:02.474179+00:00",
       "raw": {
         "slug": "restaurant-pos-specialist-toast-menu-setup-configuration-ongoing-projects",
         "title": "<a href=\"/job/restaurant-pos-specialist-toast-menu-setup-configuration-ongoing-projects\" target=\"_blank\" rel=\"noopener\"><span title=\"Restaurant Pos Specialist – Toast Menu Setup, Configuration &amp; Ongoing Projects\">Restaurant Pos Specialist – Toast Menu Setup, Configuration &amp; Ongoi...</span></a>",
@@ -4220,7 +4220,7 @@
         "websites_in_text": [],
         "handles_in_text": {}
       },
-      "scraped_at": "2026-12-31T20:00:39.789639+00:00",
+      "scraped_at": "2027-01-01T10:30:02.479561+00:00",
       "raw": {
         "slug": "fintech-development-super-payment-app-with-advanced-splitting-functionalities",
         "title": "<a href=\"/job/fintech-development-super-payment-app-with-advanced-splitting-functionalities\" target=\"_blank\" rel=\"noopener\"><span title=\"Fintech Development: Super Payment App with Advanced Splitting Functionalities\">Fintech Development: Super Payment App with Advanced Splitting Func...</span></a>",
@@ -4423,7 +4423,7 @@
         "websites_in_text": [],
         "handles_in_text": {}
       },
-      "scraped_at": "2026-12-31T20:00:39.794158+00:00",
+      "scraped_at": "2027-01-01T10:30:02.484453+00:00",
       "raw": {
         "slug": "chatbot-fix-project-debug-and-stabilize-existing-whatsapp-bot",
         "title": "<a href=\"/job/chatbot-fix-project-debug-and-stabilize-existing-whatsapp-bot\" target=\"_blank\" rel=\"noopener\"><span title=\"Chatbot Fix Project: Debug and Stabilize Existing Whatsapp Bot\">Chatbot Fix Project: Debug and Stabilize Existing Whatsapp Bot</span></a>",
@@ -4570,7 +4570,7 @@
         "websites_in_text": [],
         "handles_in_text": {}
       },
-      "scraped_at": "2026-12-31T20:00:39.798195+00:00",
+      "scraped_at": "2027-01-01T10:30:02.489091+00:00",
       "raw": {
         "slug": "development-of-a-third-party-trading-web-application-for-deriv-broker-in-kenya",
         "title": "<a href=\"/job/development-of-a-third-party-trading-web-application-for-deriv-broker-in-kenya\" target=\"_blank\" rel=\"noopener\"><span title=\"Development of a Third-Party Trading Web Application for Deriv Broker in Kenya\">Development of a Third-Party Trading Web Application for Deriv Brok...</span></a>",
@@ -5006,7 +5006,7 @@
         "websites_in_text": [],
         "handles_in_text": {}
       },
-      "scraped_at": "2026-12-31T20:00:40.675797+00:00",
+      "scraped_at": "2027-01-01T10:30:03.428972+00:00",
       "raw": {
         "slug": "develop-an-ai-powered-whatsapp-automatic-reply-system",
         "title": "<a href=\"/job/develop-an-ai-powered-whatsapp-automatic-reply-system\" target=\"_blank\" rel=\"noopener\"><span title=\"Develop an Ai-Powered Whatsapp Automatic Reply System\">Develop an Ai-Powered Whatsapp Automatic Reply System</span></a>",
@@ -5133,7 +5133,7 @@
         "websites_in_text": [],
         "handles_in_text": {}
       },
-      "scraped_at": "2026-12-31T20:00:40.682245+00:00",
+      "scraped_at": "2027-01-01T10:30:03.433485+00:00",
       "raw": {
         "slug": "hire-technical-meeting-support-partner-for-client-engagement",
         "title": "<a href=\"/job/hire-technical-meeting-support-partner-for-client-engagement\" target=\"_blank\" rel=\"noopener\"><span title=\"Hire Technical Meeting Support Partner for Client Engagement\">Hire Technical Meeting Support Partner for Client Engagement</span></a>",
@@ -5284,7 +5284,7 @@
         "websites_in_text": [],
         "handles_in_text": {}
       },
-      "scraped_at": "2026-12-31T20:00:40.687411+00:00",
+      "scraped_at": "2027-01-01T10:30:03.439531+00:00",
       "raw": {
         "slug": "microsoft-access-vba-developer-for-automated-data-import-solution",
         "title": "<a href=\"/job/microsoft-access-vba-developer-for-automated-data-import-solution\" target=\"_blank\" rel=\"noopener\"><span title=\"Microsoft Access &amp; Vba Developer for Automated Data Import Solution\">Microsoft Access &amp; Vba Developer for Automated Data Import Solution</span></a>",
@@ -5407,7 +5407,7 @@
         ],
         "handles_in_text": {}
       },
-      "scraped_at": "2026-12-31T20:00:40.692132+00:00",
+      "scraped_at": "2027-01-01T10:30:03.444912+00:00",
       "raw": {
         "slug": "experienced-medusa-developer-needed-for-e-commerce-website-upgrade-to-version-2-17",
         "title": "<a href=\"/job/experienced-medusa-developer-needed-for-e-commerce-website-upgrade-to-version-2-17\" target=\"_blank\" rel=\"noopener\"><span title=\"Experienced Medusa Developer Needed for E-commerce Website Upgrade to Version 2.17\">Experienced Medusa Developer Needed for E-commerce Website Upgrade ...</span></a>",
@@ -5563,7 +5563,7 @@
         "websites_in_text": [],
         "handles_in_text": {}
       },
-      "scraped_at": "2026-12-31T20:00:40.698475+00:00",
+      "scraped_at": "2027-01-01T10:30:03.451110+00:00",
       "raw": {
         "slug": "senior-backend-engineer-for-ai-gateway-reliability-account-suspension-investigation",
         "title": "<a href=\"/job/senior-backend-engineer-for-ai-gateway-reliability-account-suspension-investigation\" target=\"_blank\" rel=\"noopener\"><span title=\"Senior Backend Engineer for Ai Gateway Reliability &amp; Account Suspension Investigation\">Senior Backend Engineer for Ai Gateway Reliability &amp; Account Suspen...</span></a>",
@@ -5681,7 +5681,7 @@
       "title": "Ai Specialist: Automated Real Estate Video Editing Software",
       "description": "About us:<br/>\nCrosby Productions is a real estate media company based in Hendersonville, North Carolina, USA.<br/>\n<br/>\nThe project:<br/>\nWe&#039;re looking for an AI specialist to build an internal, automated real estate video-editing application from start to finish. The goal is for the software to handle 90-99% of the legwork while staff can review and revise the results.<br/>\n<br/>\nWhat we&#039;re looking for:<br/>\n1. Work from raw footage and our team&#039;s finished edits, and use the original editing timeline when available.<br/>\n2. Select usable clips and build a complete property walkthrough. Learn the timing, cuts, transitions, speed, framing, color, titles, music and sound effects from our examples.<br/>\n3. Preserve the original footage, voice and real property details. Do not invent a shot or use a generated scene in place of the property.<br/>\n4. Reject unusable footage such as gimbal resets, the camera pointed away from the property, shakes and poor framing. Check the finished video and audio for mistakes.<br/>\n5. Allow staff to review and revise the result, and test the learned style on a different property.<br/>\n<br/>\nWhat we provide:<br/>\nThe project will come with SOPs and guidelines, raw footage and final edits as reference and training data. You may use our company&#039;s ChatGPT or Claude subscription.<br/>\n<br/>\nWorking terms:<br/>\n1. Daily updates and proof of work are required.<br/>\n2. Payout: USD 2,000 fixed price for the completed project, paid through Workana.<br/>\n<br/>\nIn your proposal, please share:<br/>\n1. Similar video automation, video editing, or AI projects you have built.<br/>\n2. Your planned approach and estimated timeline.<br/>\n<br/>\nVersión en español:<br/>\n<br/>\nSobre nosotros:<br/>\nCrosby Productions es una empresa de medios inmobiliarios con sede en Hendersonville, Carolina del Norte, EE. UU.<br/>\n<br/>\nEl proyecto:<br/>\nBuscamos un especialista en IA para construir de principio a fin una aplicación interna y automatizada de edición de video inmobiliario. El objetivo es que el software realice entre el 90% y el 99% del trabajo, mientras el equipo puede revisar y corregir los resultados.<br/>\n<br/>\nQué buscamos:<br/>\n1. Trabajar a partir del material RAW y las ediciones finales de nuestro equipo, y usar la línea de tiempo de edición original cuando esté disponible.<br/>\n2. Seleccionar los clips utilizables y construir un recorrido completo de la propiedad. Aprender de nuestros ejemplos el ritmo, los cortes, las transiciones, la velocidad, el encuadre, el color, los títulos, la música y los efectos de sonido.<br/>\n3. Preservar el material original, la voz y los detalles reales de la propiedad. No inventar una toma ni usar una escena generada en lugar de la propiedad.<br/>\n4. Descartar material inutilizable, como reinicios del gimbal, la cámara apuntando fuera de la propiedad, sacudidas y mal encuadre. Revisar el video y el audio finales en busca de errores.<br/>\n5. Permitir que el equipo revise y corrija el resultado, y probar el estilo aprendido en una propiedad diferente.<br/>\n<br/>\nQué proporcionamos:<br/>\nEl proyecto incluirá SOPs y guías, material RAW y ediciones finales como referencia y datos de entrenamiento. Puedes usar la suscripción de ChatGPT o Claude de nuestra empresa.<br/>\n<br/>\nCondiciones de trabajo:<br/>\n1. Se requieren actualizaciones diarias y pruebas del trabajo realizado.<br/>\n2. Pago: USD 2,000 a precio fijo por el proyecto completo, pagado a través de Workana.<br/>\n<br/>\nEn tu propuesta, comparte:<br/>\n1. Proyectos similares de automatización de video, edición de video o IA que hayas construido.<br/>\n2. Tu enfoque previsto y el tiempo estimado.<br /><br />Category: <strong>IT &amp; Programming</strong><br />Subcategory: <strong>Artificial Intelligence</strong><br />Project size: <strong>Large</strong><br />",
       "posted_at": null,
-      "posted_relative": "Published: 11 hours ago",
+      "posted_relative": "Published: Yesterday",
       "type": "fixed",
       "budget": "USD 1,000 - 3,000",
       "currency": null,
@@ -5695,7 +5695,7 @@
       "categories": [
         "it-programming"
       ],
-      "bid_count": 36,
+      "bid_count": 42,
       "is_urgent": false,
       "deadline": null,
       "client": {
@@ -5709,7 +5709,7 @@
         "websites_in_text": [],
         "handles_in_text": {}
       },
-      "scraped_at": "2026-12-31T20:00:35.809898+00:00",
+      "scraped_at": "2027-01-01T10:29:58.666855+00:00",
       "raw": {
         "slug": "ai-specialist-automated-real-estate-video-editing-software",
         "title": "<a href=\"/job/ai-specialist-automated-real-estate-video-editing-software\" target=\"_blank\" rel=\"noopener\"><span title=\"Ai Specialist: Automated Real Estate Video Editing Software\">Ai Specialist: Automated Real Estate Video Editing Software</span></a>",
@@ -5720,7 +5720,7 @@
         "deadline": null,
         "deadlineValue": "",
         "isSearchFeatured": false,
-        "postedDate": "11 hours ago",
+        "postedDate": "Yesterday",
         "lastEmployerMessage": null,
         "isUrgent": false,
         "projectClientPlanLabel": null,
@@ -5790,8 +5790,8 @@
           },
           "callbackRoute": null
         },
-        "publishedDate": "Published: 11 hours ago",
-        "totalBids": "Bids: 36",
+        "publishedDate": "Published: Yesterday",
+        "totalBids": "Bids: 42",
         "country": "<a href=\"/jobs?country=US\"><img src=\"https://cf.wkncdn.com/static/assets/build/img/blank.4f4e80a62.gif\" class=\"flag flag-us\" title=\"United States\" loading=\"lazy\" alt=\"United States\" /></a><span class=\"country-name\" itemtype=\"http://data-vocabulary.org/Address\"><a href=\"/jobs?country=US\">United States</a></span>",
         "popoverContent": "<h4><strong>C. B.</strong></h4><p>To find out more about this client, <a href=\"https://www.workana.com/login\" class=\"text-underline skyblue\" rel=\"nofollow\">log into Workana</a>.</p>"
       }
@@ -5803,7 +5803,7 @@
       "title": "Ai Specialist: Automated Real Estate Photo Editing Software",
       "description": "About us:<br/>\nCrosby Productions is a real estate media company based in Hendersonville, North Carolina, USA.<br/>\n<br/>\nThe project:<br/>\nWe&#039;re looking for an AI specialist to build an internal, automated real estate photo-editing application from start to finish. The goal is for the software to handle 90-99% of the legwork while staff can review and revise the results.<br/>\n<br/>\nWhat we&#039;re looking for:<br/>\n1. Accept a shoot, group and align three- and five-exposure brackets, and blend HDR natively from the original exposures. Recover window views from darker exposures when available.<br/>\n2. Preserve the real property, geometry, materials, doors, windows and surroundings. Do not regenerate the whole image or invent details.<br/>\n3. Produce consistent Standard (bright, neutral) and Natural (warm, natural) looks. Correct color casts, lighting, flare and shadows locally.<br/>\n4. Handle appropriate sky replacement, temporary object cleanup, grass and garage-door corrections, and twilight edits without changing protected parts of the scene.<br/>\n5. Check output quality, flag uncertain or failed work for staff review, allow revisions, and support the existing delivery workflow.<br/>\n<br/>\nWhat we provide:<br/>\nWe&#039;ll provide SOPs, guidelines, raw images and final edits as training data. You may use the company&#039;s ChatGPT or Claude subscription.<br/>\n<br/>\nWorking terms:<br/>\n1. Provide daily updates and proof of work.<br/>\n2. Payout: USD 2,000 fixed price for the completed project, paid through Workana.<br/>\n<br/>\nIn your proposal, please share:<br/>\n1. Similar automation, computer vision, or image-processing projects you have built.<br/>\n2. Your planned approach and estimated timeline.<br/>\n<br/>\nVersión en español:<br/>\n<br/>\nSobre nosotros:<br/>\nCrosby Productions es una empresa de medios inmobiliarios con sede en Hendersonville, Carolina del Norte, EE. UU.<br/>\n<br/>\nEl proyecto:<br/>\nBuscamos un especialista en IA para construir de principio a fin una aplicación interna y automatizada de edición de fotos inmobiliarias. El objetivo es que el software realice entre el 90% y el 99% del trabajo, mientras el equipo puede revisar y corregir los resultados.<br/>\n<br/>\nQué buscamos:<br/>\n1. Recibir una sesión de fotos, agrupar y alinear brackets de tres y cinco exposiciones, y fusionar HDR de forma nativa a partir de las exposiciones originales. Recuperar las vistas por las ventanas desde las exposiciones más oscuras cuando estén disponibles.<br/>\n2. Preservar la propiedad real, la geometría, los materiales, las puertas, las ventanas y el entorno. No regenerar la imagen completa ni inventar detalles.<br/>\n3. Producir looks consistentes: Standard (luminoso, neutro) y Natural (cálido, natural). Corregir dominantes de color, iluminación, destellos y sombras de forma local.<br/>\n4. Manejar el reemplazo de cielo cuando corresponda, la limpieza de objetos temporales, correcciones de césped y puertas de garaje, y ediciones twilight sin cambiar las partes protegidas de la escena.<br/>\n5. Revisar la calidad del resultado, marcar el trabajo dudoso o fallido para revisión del equipo, permitir correcciones y ser compatible con el flujo de entrega existente.<br/>\n<br/>\nQué proporcionamos:<br/>\nProporcionaremos SOPs, guías, imágenes RAW y ediciones finales como datos de entrenamiento. Puedes usar la suscripción de ChatGPT o Claude de la empresa.<br/>\n<br/>\nCondiciones de trabajo:<br/>\n1. Enviar actualizaciones diarias y pruebas del trabajo realizado.<br/>\n2. Pago: USD 2,000 a precio fijo por el proyecto completo, pagado a través de Workana.<br/>\n<br/>\nEn tu propuesta, comparte:<br/>\n1. Proyectos similares de automatización, visión por computadora o procesamiento de imágenes que hayas construido.<br/>\n2. Tu enfoque previsto y el tiempo estimado.<br /><br />Category: <strong>IT &amp; Programming</strong><br />Subcategory: <strong>Artificial Intelligence</strong><br />Project size: <strong>Large</strong><br />",
       "posted_at": null,
-      "posted_relative": "Published: 11 hours ago",
+      "posted_relative": "Published: Yesterday",
       "type": "fixed",
       "budget": "USD 1,000 - 3,000",
       "currency": null,
@@ -5816,7 +5816,7 @@
       "categories": [
         "it-programming"
       ],
-      "bid_count": 26,
+      "bid_count": 31,
       "is_urgent": false,
       "deadline": null,
       "client": {
@@ -5830,7 +5830,7 @@
         "websites_in_text": [],
         "handles_in_text": {}
       },
-      "scraped_at": "2026-12-31T20:00:35.814526+00:00",
+      "scraped_at": "2027-01-01T10:29:58.675466+00:00",
       "raw": {
         "slug": "ai-specialist-automated-real-estate-photo-editing-software",
         "title": "<a href=\"/job/ai-specialist-automated-real-estate-photo-editing-software\" target=\"_blank\" rel=\"noopener\"><span title=\"Ai Specialist: Automated Real Estate Photo Editing Software\">Ai Specialist: Automated Real Estate Photo Editing Software</span></a>",
@@ -5841,7 +5841,7 @@
         "deadline": null,
         "deadlineValue": "",
         "isSearchFeatured": false,
-        "postedDate": "11 hours ago",
+        "postedDate": "Yesterday",
         "lastEmployerMessage": null,
         "isUrgent": false,
         "projectClientPlanLabel": null,
@@ -5905,8 +5905,8 @@
           },
           "callbackRoute": null
         },
-        "publishedDate": "Published: 11 hours ago",
-        "totalBids": "Bids: 26",
+        "publishedDate": "Published: Yesterday",
+        "totalBids": "Bids: 31",
         "country": "<a href=\"/jobs?country=US\"><img src=\"https://cf.wkncdn.com/static/assets/build/img/blank.4f4e80a62.gif\" class=\"flag flag-us\" title=\"United States\" loading=\"lazy\" alt=\"United States\" /></a><span class=\"country-name\" itemtype=\"http://data-vocabulary.org/Address\"><a href=\"/jobs?country=US\">United States</a></span>",
         "popoverContent": "<h4><strong>C. B.</strong></h4><p>To find out more about this client, <a href=\"https://www.workana.com/login\" class=\"text-underline skyblue\" rel=\"nofollow\">log into Workana</a>.</p>"
       }
@@ -5951,7 +5951,7 @@
         ],
         "handles_in_text": {}
       },
-      "scraped_at": "2026-12-31T20:00:36.771235+00:00",
+      "scraped_at": "2027-01-01T10:29:59.440175+00:00",
       "raw": {
         "slug": "qa-tester-web-mobile-apps-ai-assisted-testing-full-time-15-hr",
         "title": "<a href=\"/job/qa-tester-web-mobile-apps-ai-assisted-testing-full-time-15-hr\" target=\"_blank\" rel=\"noopener\"><span title=\"Qa Tester: Test Ai-Built Web &amp; Mobile Apps (Full-Time, $15–20/hr)\">Qa Tester: Test Ai-Built Web &amp; Mobile Apps (Full-Time, $15–20/hr)</span></a>",
@@ -6098,7 +6098,7 @@
         ],
         "handles_in_text": {}
       },
-      "scraped_at": "2026-12-31T20:00:36.775460+00:00",
+      "scraped_at": "2027-01-01T10:29:59.450668+00:00",
       "raw": {
         "slug": "front-end-developer-react-next-js-ai-assisted-ui-building-full-time-20-hr",
         "title": "<a href=\"/job/front-end-developer-react-next-js-ai-assisted-ui-building-full-time-20-hr\" target=\"_blank\" rel=\"noopener\"><span title=\"Front-End Developer: React/Next.js Uis for Ai-Built Apps (Full-Time, $20–25/hr)\">Front-End Developer: React/Next.js Uis for Ai-Built Apps (Full-Time...</span></a>",
@@ -6248,7 +6248,7 @@
         "websites_in_text": [],
         "handles_in_text": {}
       },
-      "scraped_at": "2026-12-31T20:00:37.796086+00:00",
+      "scraped_at": "2027-01-01T10:30:00.443947+00:00",
       "raw": {
         "slug": "develop-a-solidity-smart-contract-for-crypto-flash-loans-and-atomic-trades",
         "title": "<a href=\"/job/develop-a-solidity-smart-contract-for-crypto-flash-loans-and-atomic-trades\" target=\"_blank\" rel=\"noopener\"><span title=\"Develop a Solidity Smart Contract for Crypto Flash Loans and Atomic Trades\">Develop a Solidity Smart Contract for Crypto Flash Loans and Atomic...</span></a>",
@@ -6358,7 +6358,7 @@
         "websites_in_text": [],
         "handles_in_text": {}
       },
-      "scraped_at": "2026-12-31T20:00:37.800471+00:00",
+      "scraped_at": "2027-01-01T10:30:00.452133+00:00",
       "raw": {
         "slug": "seeking-large-private-software-codebases-for-ai-model-training",
         "title": "<a href=\"/job/seeking-large-private-software-codebases-for-ai-model-training\" target=\"_blank\" rel=\"noopener\"><span title=\"Seeking Large Private Software Codebases for Ai Model Training\">Seeking Large Private Software Codebases for Ai Model Training</span></a>",
@@ -6485,7 +6485,7 @@
         "websites_in_text": [],
         "handles_in_text": {}
       },
-      "scraped_at": "2026-12-31T12:35:42.263135+00:00",
+      "scraped_at": "2027-01-01T07:29:01.151389+00:00",
       "raw": {
         "slug": "ai-powered-whatsapp-automation-for-24-7-customer-support",
         "title": "<a href=\"/job/ai-powered-whatsapp-automation-for-24-7-customer-support\" target=\"_blank\" rel=\"noopener\"><span title=\"Ai-Powered Whatsapp Automation for 24/7 Customer Support\">Ai-Powered Whatsapp Automation for 24/7 Customer Support</span></a>",
@@ -6640,7 +6640,7 @@
         ],
         "handles_in_text": {}
       },
-      "scraped_at": "2026-12-31T20:00:38.630154+00:00",
+      "scraped_at": "2027-01-01T10:30:01.440804+00:00",
       "raw": {
         "slug": "experienced-developer-for-pix-payment-integration-with-real-time-webhooks",
         "title": "<a href=\"/job/experienced-developer-for-pix-payment-integration-with-real-time-webhooks\" target=\"_blank\" rel=\"noopener\"><span title=\"Experienced Developer for Pix Payment Integration with Real-time Webhooks\">Experienced Developer for Pix Payment Integration with Real-time We...</span></a>",
@@ -6758,7 +6758,7 @@
         "websites_in_text": [],
         "handles_in_text": {}
       },
-      "scraped_at": "2026-12-31T20:00:38.634861+00:00",
+      "scraped_at": "2027-01-01T10:30:01.445002+00:00",
       "raw": {
         "slug": "tiktok-shop-operations-manager-for-e-commerce-platform-management",
         "title": "<a href=\"/job/tiktok-shop-operations-manager-for-e-commerce-platform-management\" target=\"_blank\" rel=\"noopener\"><span title=\"Tiktok Shop Operations Manager for E-commerce Platform Management\">Tiktok Shop Operations Manager for E-commerce Platform Management</span></a>",
@@ -6893,7 +6893,7 @@
         "websites_in_text": [],
         "handles_in_text": {}
       },
-      "scraped_at": "2026-12-31T20:00:39.771686+00:00",
+      "scraped_at": "2027-01-01T10:30:02.459282+00:00",
       "raw": {
         "slug": "sage-300-payroll-ehrms-implementation-configuration-data-migration-testing",
         "title": "<a href=\"/job/sage-300-payroll-ehrms-implementation-configuration-data-migration-testing\" target=\"_blank\" rel=\"noopener\"><span title=\"Sage 300 Payroll &amp; Ehrms Implementation: Configuration, Data Migration &amp; Testing\">Sage 300 Payroll &amp; Ehrms Implementation: Configuration, Data Migrat...</span></a>",
@@ -7025,7 +7025,7 @@
         "websites_in_text": [],
         "handles_in_text": {}
       },
-      "scraped_at": "2026-12-31T20:00:39.775861+00:00",
+      "scraped_at": "2027-01-01T10:30:02.462722+00:00",
       "raw": {
         "slug": "women-and-men-clothes",
         "title": "<a href=\"/job/women-and-men-clothes\" target=\"_blank\" rel=\"noopener\"><span title=\"Women and men clothes\">Women and men clothes</span></a>",
@@ -7303,7 +7303,7 @@
         ],
         "handles_in_text": {}
       },
-      "scraped_at": "2026-12-31T20:00:40.667035+00:00",
+      "scraped_at": "2027-01-01T10:30:03.418925+00:00",
       "raw": {
         "slug": "experienced-developer-for-wordpress-react-and-python-website-redesign",
         "title": "<a href=\"/job/experienced-developer-for-wordpress-react-and-python-website-redesign\" target=\"_blank\" rel=\"noopener\"><span title=\"Experienced Developer for Wordpress, React, and Python Website Redesign\">Experienced Developer for Wordpress, React, and Python Website Rede...</span></a>",
@@ -7431,7 +7431,7 @@
         "websites_in_text": [],
         "handles_in_text": {}
       },
-      "scraped_at": "2026-12-31T20:00:41.742292+00:00",
+      "scraped_at": "2027-01-01T10:30:04.430646+00:00",
       "raw": {
         "slug": "develop-a-scalable-english-online-class-platform-for-virtual-students",
         "title": "<a href=\"/job/develop-a-scalable-english-online-class-platform-for-virtual-students\" target=\"_blank\" rel=\"noopener\"><span title=\"Develop a Scalable English Online Class Platform for Virtual Students\">Develop a Scalable English Online Class Platform for Virtual Students</span></a>",
@@ -7556,7 +7556,7 @@
         "websites_in_text": [],
         "handles_in_text": {}
       },
-      "scraped_at": "2026-12-31T20:00:41.746511+00:00",
+      "scraped_at": "2027-01-01T10:30:04.437254+00:00",
       "raw": {
         "slug": "develop-an-ai-powered-whatsapp-customer-service-automation-system-1",
         "title": "<a href=\"/job/develop-an-ai-powered-whatsapp-customer-service-automation-system-1\" target=\"_blank\" rel=\"noopener\"><span title=\"Develop an Ai-Powered Whatsapp Customer Service Automation System\">Develop an Ai-Powered Whatsapp Customer Service Automation System</span></a>",
@@ -7696,7 +7696,7 @@
         "websites_in_text": [],
         "handles_in_text": {}
       },
-      "scraped_at": "2026-12-31T20:00:41.750805+00:00",
+      "scraped_at": "2027-01-01T10:30:04.445762+00:00",
       "raw": {
         "slug": "ai-powered-digital-asset-execution-specialist-for-rapid-fulfillment",
         "title": "<a href=\"/job/ai-powered-digital-asset-execution-specialist-for-rapid-fulfillment\" target=\"_blank\" rel=\"noopener\"><span title=\"Ai-Powered Digital Asset Execution Specialist for Rapid Fulfillment\">Ai-Powered Digital Asset Execution Specialist for Rapid Fulfillment</span></a>",
@@ -7819,7 +7819,7 @@
         "websites_in_text": [],
         "handles_in_text": {}
       },
-      "scraped_at": "2026-12-31T20:00:41.756561+00:00",
+      "scraped_at": "2027-01-01T10:30:04.453376+00:00",
       "raw": {
         "slug": "develop-a-mobile-statistical-calculator-app-for-six-sigma-practitioners",
         "title": "<a href=\"/job/develop-a-mobile-statistical-calculator-app-for-six-sigma-practitioners\" target=\"_blank\" rel=\"noopener\"><span title=\"Develop a Mobile Statistical Calculator App for Six Sigma Practitioners\">Develop a Mobile Statistical Calculator App for Six Sigma Practitio...</span></a>",
@@ -7946,7 +7946,7 @@
         "websites_in_text": [],
         "handles_in_text": {}
       },
-      "scraped_at": "2026-12-31T20:00:41.760955+00:00",
+      "scraped_at": "2027-01-01T10:30:04.460634+00:00",
       "raw": {
         "slug": "ai-powered-multilingual-whatsapp-response-automation",
         "title": "<a href=\"/job/ai-powered-multilingual-whatsapp-response-automation\" target=\"_blank\" rel=\"noopener\"><span title=\"Ai-Powered Multilingual Whatsapp Response Automation\">Ai-Powered Multilingual Whatsapp Response Automation</span></a>",
@@ -8059,7 +8059,7 @@
         "websites_in_text": [],
         "handles_in_text": {}
       },
-      "scraped_at": "2026-12-31T20:00:41.765922+00:00",
+      "scraped_at": "2027-01-01T10:30:04.465734+00:00",
       "raw": {
         "slug": "aws-solutions-architect-with-networking-security-automation-expertise",
         "title": "<a href=\"/job/aws-solutions-architect-with-networking-security-automation-expertise\" target=\"_blank\" rel=\"noopener\"><span title=\"Aws Solutions Architect with Networking &amp; Security Automation Expertise\">Aws Solutions Architect with Networking &amp; Security Automation Exper...</span></a>",
@@ -8171,7 +8171,7 @@
         "websites_in_text": [],
         "handles_in_text": {}
       },
-      "scraped_at": "2026-12-31T20:00:41.774544+00:00",
+      "scraped_at": "2027-01-01T10:30:04.473833+00:00",
       "raw": {
         "slug": "ai-whatsapp-sales-automation",
         "title": "<a href=\"/job/ai-whatsapp-sales-automation\" target=\"_blank\" rel=\"noopener\"><span title=\"Ai Whatsapp Sales Automation\">Ai Whatsapp Sales Automation</span></a>",
@@ -8349,7 +8349,7 @@
         ],
         "handles_in_text": {}
       },
-      "scraped_at": "2026-12-31T20:00:42.630850+00:00",
+      "scraped_at": "2027-01-01T10:30:05.431636+00:00",
       "raw": {
         "slug": "telnyx-webrtc-calling-mvp-integration-for-telesalesos-application",
         "title": "<a href=\"/job/telnyx-webrtc-calling-mvp-integration-for-telesalesos-application\" target=\"_blank\" rel=\"noopener\"><span title=\"Telnyx Webrtc Calling Mvp Integration for Telesalesos Application\">Telnyx Webrtc Calling Mvp Integration for Telesalesos Application</span></a>",
@@ -8512,7 +8512,7 @@
         "websites_in_text": [],
         "handles_in_text": {}
       },
-      "scraped_at": "2026-12-31T20:00:40.671723+00:00",
+      "scraped_at": "2027-01-01T10:30:03.425219+00:00",
       "raw": {
         "slug": "backend-developer-for-hotel-room-booking-system-reliability",
         "title": "<a href=\"/job/backend-developer-for-hotel-room-booking-system-reliability\" target=\"_blank\" rel=\"noopener\"><span title=\"Backend Developer for Hotel Room Booking System Reliability\">Backend Developer for Hotel Room Booking System Reliability</span></a>",
@@ -8627,6 +8627,124 @@
         "totalBids": "Bids: 7",
         "country": "<a href=\"/jobs?country=UA\"><img src=\"https://cf.wkncdn.com/static/assets/build/img/blank.4f4e80a62.gif\" class=\"flag flag-ua\" title=\"Ukraine\" loading=\"lazy\" alt=\"Ukraine\" /></a><span class=\"country-name\" itemtype=\"http://data-vocabulary.org/Address\"><a href=\"/jobs?country=UA\">Ukraine</a></span>",
         "popoverContent": "<h4><strong>V.</strong></h4><p>To find out more about this client, <a href=\"https://www.workana.com/login\" class=\"text-underline skyblue\" rel=\"nofollow\">log into Workana</a>.</p>"
+      }
+    },
+    {
+      "portal": "workana",
+      "external_id": "experienced-apollo-io-operator-with-strong-it-skills",
+      "url": "https://www.workana.com/job/experienced-apollo-io-operator-with-strong-it-skills",
+      "title": "Experienced Apollo.io Operator with Strong It Skills",
+      "description": "We are seeking a skilled freelancer to operate <a href=\"http://Apollo.io\" target=\"_blank\" class=\"js-check-for-external\" rel=\"nofollow noopener\">Apollo.io</a> software for our business needs. The ideal candidate will have a strong understanding of the <a href=\"http://Apollo.io\" target=\"_blank\" class=\"js-check-for-external\" rel=\"nofollow noopener\">Apollo.io</a> platform and possess general IT proficiency to ensure smooth operation, data management, and potential troubleshooting. Responsibilities may include managing lead lists, executing outreach campaigns, maintaining data integrity, and providing technical support related to the software. We are looking for someone who can efficiently leverage <a href=\"http://Apollo.io&#039;s\" target=\"_blank\" class=\"js-check-for-external\" rel=\"nofollow noopener\">Apollo.io&#039;s</a> features to support our sales and marketing efforts.<br /><br />Category: <strong>IT &amp; Programming</strong><br />Subcategory: <strong>Other</strong><br />Project size: <strong>Medium</strong><br />",
+      "posted_at": null,
+      "posted_relative": "Published: 2 months ago",
+      "type": "hourly",
+      "budget": "Less than USD 15 / hour",
+      "currency": null,
+      "skills": [
+        "CRM",
+        "IT",
+        "Technical Support",
+        "API"
+      ],
+      "categories": [
+        "it-programming"
+      ],
+      "bid_count": 22,
+      "is_urgent": false,
+      "deadline": null,
+      "client": {
+        "author_name": "Rocky P.",
+        "is_company": false,
+        "country": "United States",
+        "rating": "0.00",
+        "payment_verified": true,
+        "client_plan": null,
+        "emails_in_text": [],
+        "websites_in_text": [
+          "Apollo.io",
+          "http://Apollo.io"
+        ],
+        "handles_in_text": {}
+      },
+      "scraped_at": "2027-01-01T07:29:06.182859+00:00",
+      "raw": {
+        "slug": "experienced-apollo-io-operator-with-strong-it-skills",
+        "title": "<a href=\"/job/experienced-apollo-io-operator-with-strong-it-skills\" target=\"_blank\" rel=\"noopener\"><span title=\"Experienced Apollo.io Operator with Strong It Skills\">Experienced Apollo.io Operator with Strong It Skills</span></a>",
+        "url": "#",
+        "authorName": "Rocky P.",
+        "description": "We are seeking a skilled freelancer to operate <a href=\"http://Apollo.io\" target=\"_blank\" class=\"js-check-for-external\" rel=\"nofollow noopener\">Apollo.io</a> software for our business needs. The ideal candidate will have a strong understanding of the <a href=\"http://Apollo.io\" target=\"_blank\" class=\"js-check-for-external\" rel=\"nofollow noopener\">Apollo.io</a> platform and possess general IT proficiency to ensure smooth operation, data management, and potential troubleshooting. Responsibilities may include managing lead lists, executing outreach campaigns, maintaining data integrity, and providing technical support related to the software. We are looking for someone who can efficiently leverage <a href=\"http://Apollo.io&#039;s\" target=\"_blank\" class=\"js-check-for-external\" rel=\"nofollow noopener\">Apollo.io&#039;s</a> features to support our sales and marketing efforts.<br /><br />Category: <strong>IT &amp; Programming</strong><br />Subcategory: <strong>Other</strong><br />Project size: <strong>Medium</strong><br />",
+        "isHourly": true,
+        "deadline": null,
+        "deadlineValue": "",
+        "isSearchFeatured": false,
+        "postedDate": "2 months ago",
+        "lastEmployerMessage": "2 months ago",
+        "isUrgent": false,
+        "projectClientPlanLabel": null,
+        "showMainDetails": true,
+        "showDescription": true,
+        "showSkills": true,
+        "skills": [
+          {
+            "anchorText": "CRM",
+            "anchorLink": "https://www.workana.com/jobs?skills=crm",
+            "isCertified": false,
+            "title": "CRM Freelance Jobs"
+          },
+          {
+            "anchorText": "IT",
+            "anchorLink": "https://www.workana.com/jobs?skills=it",
+            "isCertified": false,
+            "title": "IT Freelance Jobs"
+          },
+          {
+            "anchorText": "Technical Support",
+            "anchorLink": "https://www.workana.com/jobs?skills=technical-support",
+            "isCertified": false,
+            "title": "Technical Support Freelance Jobs"
+          },
+          {
+            "anchorText": "API",
+            "anchorLink": "https://www.workana.com/jobs?skills=api",
+            "isCertified": false,
+            "title": "API Freelance Jobs"
+          }
+        ],
+        "profileLogo": "<img src=\"https://cf.wkncdn.com/static/assets/build/img/jobs/sneak-peek-user.dc8777a76.svg\" class=\"media-object\" alt=\"Freelancer Rocky P.\" width=\"60\" title=\"Rocky P.\" loading=\"lazy\" />",
+        "rating": {
+          "value": "0.00",
+          "label": "0.00 of 5.00"
+        },
+        "hasVerifiedPaymentMethod": true,
+        "budget": "Less than USD 15 / hour",
+        "infoImg": "<img src=\"https://cf.wkncdn.com/static/assets/build/img/svg/icon-helper.d54f3d057.svg\" width=\"17\" height=\"17\" alt=\"\" />",
+        "isInvite": false,
+        "dismissInvitationUrl": "https://www.workana.com/users/invitation_dismiss/experienced-apollo-io-operator-with-strong-it-skills",
+        "isLogged": false,
+        "isCompany": false,
+        "showCta": true,
+        "onboardingRoute": "https://www.workana.com/worker-onboarding-steps",
+        "showSeeMoreLink": false,
+        "shortDescription": "",
+        "hasThread": false,
+        "hasContacted": false,
+        "showReportProject": false,
+        "inboxUrl": "#",
+        "freelancerAuthDialog": {
+          "intention": "make_bid_action",
+          "initials": {
+            "label": "Place a bid",
+            "class": "btn btn-inverse",
+            "permissionsParams": {
+              "projectSlug": "experienced-apollo-io-operator-with-strong-it-skills"
+            }
+          },
+          "callbackRoute": null
+        },
+        "publishedDate": "Published: 2 months ago",
+        "totalBids": "Bids: 22",
+        "country": "<a href=\"/jobs?country=US\"><img src=\"https://cf.wkncdn.com/static/assets/build/img/blank.4f4e80a62.gif\" class=\"flag flag-us\" title=\"United States\" loading=\"lazy\" alt=\"United States\" /></a><span class=\"country-name\" itemtype=\"http://data-vocabulary.org/Address\"><a href=\"/jobs?country=US\">United States</a></span>",
+        "popoverContent": "<h4><strong>Rocky P.</strong></h4><p>To find out more about this client, <a href=\"https://www.workana.com/login\" class=\"text-underline skyblue\" rel=\"nofollow\">log into Workana</a>.</p>"
       }
     }
   ]
