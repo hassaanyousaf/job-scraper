@@ -1,0 +1,2304 @@
+{
+  "portal": "dice",
+  "last_run": "2026-12-31T20:01:14.234483+00:00",
+  "job_count": 85,
+  "jobs": [
+    {
+      "portal": "dice",
+      "external_id": "1bed9508-8eed-4bca-82ab-451e4853c66f",
+      "url": "https://www.dice.com/job-detail/1bed9508-8eed-4bca-82ab-451e4853c66f",
+      "title": "Software Engineer",
+      "description": null,
+      "posted_at": null,
+      "posted_relative": "Today",
+      "type": "Full-time",
+      "salary": "USD 100,001.00 - 140,000.00 per year",
+      "location": "Huntsville, Alabama",
+      "work_setting": null,
+      "skills": [],
+      "categories": [
+        "tech-job-board"
+      ],
+      "client": {
+        "company_name": "SAIC",
+        "company_profile_url": "https://www.dice.com/company-profile/9340a448-31ef-57db-9452-d55b0f3675cf?companyname=SAIC",
+        "is_company": true,
+        "emails_in_text": [],
+        "websites_in_text": [],
+        "handles_in_text": {}
+      },
+      "scraped_at": "2026-12-31T08:47:02.725372+00:00",
+      "raw": null
+    },
+    {
+      "portal": "dice",
+      "external_id": "83b9aa3f-10bc-421d-baf3-9827a10a0627",
+      "url": "https://www.dice.com/job-detail/83b9aa3f-10bc-421d-baf3-9827a10a0627",
+      "title": "Software Engineering - Software Engineer-Other - Advanced",
+      "description": null,
+      "posted_at": null,
+      "posted_relative": "Today",
+      "type": "Contract",
+      "salary": "$58 - $60 per hour",
+      "location": "Plano, Texas",
+      "work_setting": null,
+      "skills": [],
+      "categories": [
+        "tech-job-board"
+      ],
+      "client": {
+        "company_name": "BCforward",
+        "company_profile_url": "https://www.dice.com/company-profile/2240c038-e2de-57f4-a3b9-d4ea94d46434?companyname=BCforward",
+        "is_company": true,
+        "emails_in_text": [],
+        "websites_in_text": [],
+        "handles_in_text": {}
+      },
+      "scraped_at": "2026-12-31T20:01:11.596599+00:00",
+      "raw": null
+    },
+    {
+      "portal": "dice",
+      "external_id": "2043d1ba-57c1-4e3e-a7e2-f16e711b203a",
+      "url": "https://www.dice.com/job-detail/2043d1ba-57c1-4e3e-a7e2-f16e711b203a",
+      "title": "Software Engineer",
+      "description": null,
+      "posted_at": null,
+      "posted_relative": "Today",
+      "type": "Contract",
+      "salary": "$50 - $57.00 per hour",
+      "location": "Los Angeles, California",
+      "work_setting": null,
+      "skills": [],
+      "categories": [
+        "tech-job-board"
+      ],
+      "client": {
+        "company_name": "TSR Consulting Services, Inc.",
+        "company_profile_url": "https://www.dice.com/company-profile/2a69a58b-4ffc-5333-af4d-d9972129a975?companyname=TSR%20Consulting%20Services%2C%20Inc.",
+        "is_company": true,
+        "emails_in_text": [],
+        "websites_in_text": [],
+        "handles_in_text": {}
+      },
+      "scraped_at": "2026-12-31T20:01:11.597513+00:00",
+      "raw": null
+    },
+    {
+      "portal": "dice",
+      "external_id": "edb89091-8418-4000-a7d1-48eb8e5181af",
+      "url": "https://www.dice.com/job-detail/edb89091-8418-4000-a7d1-48eb8e5181af",
+      "title": "Software Engineer",
+      "description": null,
+      "posted_at": null,
+      "posted_relative": "Today",
+      "type": "Full-time",
+      "salary": "USD 160,001.00 - 200,000.00 per year",
+      "location": "Huntsville, Alabama",
+      "work_setting": null,
+      "skills": [],
+      "categories": [
+        "tech-job-board"
+      ],
+      "client": {
+        "company_name": "SAIC",
+        "company_profile_url": "https://www.dice.com/company-profile/9340a448-31ef-57db-9452-d55b0f3675cf?companyname=SAIC",
+        "is_company": true,
+        "emails_in_text": [],
+        "websites_in_text": [],
+        "handles_in_text": {}
+      },
+      "scraped_at": "2026-12-31T10:13:54.368092+00:00",
+      "raw": null
+    },
+    {
+      "portal": "dice",
+      "external_id": "56dbda33-073c-455b-aac4-41b350bdf1ae",
+      "url": "https://www.dice.com/job-detail/56dbda33-073c-455b-aac4-41b350bdf1ae",
+      "title": "Software Engineer",
+      "description": null,
+      "posted_at": null,
+      "posted_relative": "Today",
+      "type": "Full-time",
+      "salary": "USD 160,001.00 - 200,000.00 per year",
+      "location": "Suitland-Silver Hill, Maryland",
+      "work_setting": null,
+      "skills": [],
+      "categories": [
+        "tech-job-board"
+      ],
+      "client": {
+        "company_name": "SAIC",
+        "company_profile_url": "https://www.dice.com/company-profile/9340a448-31ef-57db-9452-d55b0f3675cf?companyname=SAIC",
+        "is_company": true,
+        "emails_in_text": [],
+        "websites_in_text": [],
+        "handles_in_text": {}
+      },
+      "scraped_at": "2026-12-31T08:47:03.553884+00:00",
+      "raw": null
+    },
+    {
+      "portal": "dice",
+      "external_id": "73b600b8-0ee9-45c1-97f9-d3e74c47b707",
+      "url": "https://www.dice.com/job-detail/73b600b8-0ee9-45c1-97f9-d3e74c47b707",
+      "title": "Full Stack Software Engineer - Top Secret Clearance Required",
+      "description": null,
+      "posted_at": null,
+      "posted_relative": "Today",
+      "type": "Contract",
+      "salary": "$70 - $100 per hour",
+      "location": "Malvern, Pennsylvania",
+      "work_setting": null,
+      "skills": [],
+      "categories": [
+        "tech-job-board"
+      ],
+      "client": {
+        "company_name": "Beacon Hill",
+        "company_profile_url": null,
+        "is_company": true,
+        "emails_in_text": [],
+        "websites_in_text": [],
+        "handles_in_text": {}
+      },
+      "scraped_at": "2026-12-31T20:01:11.598469+00:00",
+      "raw": null
+    },
+    {
+      "portal": "dice",
+      "external_id": "7ac0feaf-52dd-441f-9754-acb4b958d974",
+      "url": "https://www.dice.com/job-detail/7ac0feaf-52dd-441f-9754-acb4b958d974",
+      "title": "Full Stack Software Engineer - Top Secret Clearance Required",
+      "description": null,
+      "posted_at": null,
+      "posted_relative": "Today",
+      "type": "Contract",
+      "salary": "$70 - $100 per hour",
+      "location": "Malvern, Pennsylvania",
+      "work_setting": null,
+      "skills": [],
+      "categories": [
+        "tech-job-board"
+      ],
+      "client": {
+        "company_name": "Beacon Hill",
+        "company_profile_url": null,
+        "is_company": true,
+        "emails_in_text": [],
+        "websites_in_text": [],
+        "handles_in_text": {}
+      },
+      "scraped_at": "2026-12-31T20:01:11.599444+00:00",
+      "raw": null
+    },
+    {
+      "portal": "dice",
+      "external_id": "39b9f83e-2bca-45de-ba50-dc80e3f2f4f2",
+      "url": "https://www.dice.com/job-detail/39b9f83e-2bca-45de-ba50-dc80e3f2f4f2",
+      "title": "Senior Software Engineer",
+      "description": null,
+      "posted_at": null,
+      "posted_relative": "Today",
+      "type": "Contract",
+      "salary": "$75 - $80 per hour",
+      "location": "Boston, Massachusetts",
+      "work_setting": null,
+      "skills": [],
+      "categories": [
+        "tech-job-board"
+      ],
+      "client": {
+        "company_name": "Dexian LLC",
+        "company_profile_url": "https://www.dice.com/company-profile/dcacec2d-98cd-50f4-9e8e-2f67051c4c3c?companyname=Dexian%20LLC",
+        "is_company": true,
+        "emails_in_text": [],
+        "websites_in_text": [],
+        "handles_in_text": {}
+      },
+      "scraped_at": "2026-12-31T20:01:11.600493+00:00",
+      "raw": null
+    },
+    {
+      "portal": "dice",
+      "external_id": "8bfd331c-08be-4539-aa3f-90af0faf8a26",
+      "url": "https://www.dice.com/job-detail/8bfd331c-08be-4539-aa3f-90af0faf8a26",
+      "title": "Software Engineer 3",
+      "description": null,
+      "posted_at": null,
+      "posted_relative": "Today",
+      "type": "Contract",
+      "salary": "USD100 - USD100",
+      "location": "Austin, Texas",
+      "work_setting": null,
+      "skills": [],
+      "categories": [
+        "tech-job-board"
+      ],
+      "client": {
+        "company_name": "Randstad Digital",
+        "company_profile_url": "https://www.dice.com/company-profile/ee3855f3-d056-5325-bc31-ad5f53052a28?companyname=Randstad%20Digital",
+        "is_company": true,
+        "emails_in_text": [],
+        "websites_in_text": [],
+        "handles_in_text": {}
+      },
+      "scraped_at": "2026-12-31T18:06:45.295648+00:00",
+      "raw": null
+    },
+    {
+      "portal": "dice",
+      "external_id": "50b3a221-1f7e-4273-a814-ee4dad260b60",
+      "url": "https://www.dice.com/job-detail/50b3a221-1f7e-4273-a814-ee4dad260b60",
+      "title": "GM Resident Software Engineer- 278986",
+      "description": null,
+      "posted_at": null,
+      "posted_relative": "Today",
+      "type": "Contract",
+      "salary": "USD40 - USD47",
+      "location": "Troy, Michigan",
+      "work_setting": null,
+      "skills": [],
+      "categories": [
+        "tech-job-board"
+      ],
+      "client": {
+        "company_name": "Randstad Digital",
+        "company_profile_url": "https://www.dice.com/company-profile/ee3855f3-d056-5325-bc31-ad5f53052a28?companyname=Randstad%20Digital",
+        "is_company": true,
+        "emails_in_text": [],
+        "websites_in_text": [],
+        "handles_in_text": {}
+      },
+      "scraped_at": "2026-12-31T20:01:11.602483+00:00",
+      "raw": null
+    },
+    {
+      "portal": "dice",
+      "external_id": "e5b649c7-e605-4e6c-b1d9-1f96fa93b43c",
+      "url": "https://www.dice.com/job-detail/e5b649c7-e605-4e6c-b1d9-1f96fa93b43c",
+      "title": "Senior Cloud Software Engineer - AWS",
+      "description": null,
+      "posted_at": null,
+      "posted_relative": "Today",
+      "type": "Contract",
+      "salary": "$75.00 - $78 per hour",
+      "location": "Jersey City, New Jersey",
+      "work_setting": null,
+      "skills": [],
+      "categories": [
+        "tech-job-board"
+      ],
+      "client": {
+        "company_name": "BCforward",
+        "company_profile_url": "https://www.dice.com/company-profile/2240c038-e2de-57f4-a3b9-d4ea94d46434?companyname=BCforward",
+        "is_company": true,
+        "emails_in_text": [],
+        "websites_in_text": [],
+        "handles_in_text": {}
+      },
+      "scraped_at": "2026-12-31T20:01:11.603514+00:00",
+      "raw": null
+    },
+    {
+      "portal": "dice",
+      "external_id": "5b3f714c-b269-47cf-b40b-f39c41fed911",
+      "url": "https://www.dice.com/job-detail/5b3f714c-b269-47cf-b40b-f39c41fed911",
+      "title": "Senior Pega Software Engineer",
+      "description": null,
+      "posted_at": null,
+      "posted_relative": "Today",
+      "type": "Contract",
+      "salary": "USD55 - USD65",
+      "location": "Plano, Texas",
+      "work_setting": null,
+      "skills": [],
+      "categories": [
+        "tech-job-board"
+      ],
+      "client": {
+        "company_name": "Randstad Digital",
+        "company_profile_url": "https://www.dice.com/company-profile/ee3855f3-d056-5325-bc31-ad5f53052a28?companyname=Randstad%20Digital",
+        "is_company": true,
+        "emails_in_text": [],
+        "websites_in_text": [],
+        "handles_in_text": {}
+      },
+      "scraped_at": "2026-12-31T20:01:11.604498+00:00",
+      "raw": null
+    },
+    {
+      "portal": "dice",
+      "external_id": "979d1b07-9771-46fa-a252-bab69c73cddf",
+      "url": "https://www.dice.com/job-detail/979d1b07-9771-46fa-a252-bab69c73cddf",
+      "title": "Sr Software Engineer",
+      "description": null,
+      "posted_at": null,
+      "posted_relative": "Today",
+      "type": "Contract",
+      "salary": "USD79 - USD80",
+      "location": "Boston, Massachusetts",
+      "work_setting": null,
+      "skills": [],
+      "categories": [
+        "tech-job-board"
+      ],
+      "client": {
+        "company_name": "Randstad Digital",
+        "company_profile_url": "https://www.dice.com/company-profile/ee3855f3-d056-5325-bc31-ad5f53052a28?companyname=Randstad%20Digital",
+        "is_company": true,
+        "emails_in_text": [],
+        "websites_in_text": [],
+        "handles_in_text": {}
+      },
+      "scraped_at": "2026-12-31T20:01:11.605485+00:00",
+      "raw": null
+    },
+    {
+      "portal": "dice",
+      "external_id": "7cc3b38e-517f-4b44-b867-c43de63f60cd",
+      "url": "https://www.dice.com/job-detail/7cc3b38e-517f-4b44-b867-c43de63f60cd",
+      "title": "Senior Software Engineer",
+      "description": null,
+      "posted_at": null,
+      "posted_relative": "Today",
+      "type": "Contract",
+      "salary": "USD37 - USD47",
+      "location": "Lisle, Illinois",
+      "work_setting": null,
+      "skills": [],
+      "categories": [
+        "tech-job-board"
+      ],
+      "client": {
+        "company_name": "Randstad Digital",
+        "company_profile_url": "https://www.dice.com/company-profile/ee3855f3-d056-5325-bc31-ad5f53052a28?companyname=Randstad%20Digital",
+        "is_company": true,
+        "emails_in_text": [],
+        "websites_in_text": [],
+        "handles_in_text": {}
+      },
+      "scraped_at": "2026-12-31T20:01:11.606481+00:00",
+      "raw": null
+    },
+    {
+      "portal": "dice",
+      "external_id": "5665b14f-1ada-489d-866d-dbc92a3d9f0e",
+      "url": "https://www.dice.com/job-detail/5665b14f-1ada-489d-866d-dbc92a3d9f0e",
+      "title": "Sr Full-Stack Software Engineer",
+      "description": null,
+      "posted_at": null,
+      "posted_relative": "Today",
+      "type": "Contract",
+      "salary": "USD55 - USD65",
+      "location": "Jersey City, New Jersey",
+      "work_setting": null,
+      "skills": [],
+      "categories": [
+        "tech-job-board"
+      ],
+      "client": {
+        "company_name": "Randstad Digital",
+        "company_profile_url": "https://www.dice.com/company-profile/ee3855f3-d056-5325-bc31-ad5f53052a28?companyname=Randstad%20Digital",
+        "is_company": true,
+        "emails_in_text": [],
+        "websites_in_text": [],
+        "handles_in_text": {}
+      },
+      "scraped_at": "2026-12-31T20:01:11.608370+00:00",
+      "raw": null
+    },
+    {
+      "portal": "dice",
+      "external_id": "db75cf31-2170-4be6-9ff5-5deed56a4fb1",
+      "url": "https://www.dice.com/job-detail/db75cf31-2170-4be6-9ff5-5deed56a4fb1",
+      "title": "Software Engineer",
+      "description": null,
+      "posted_at": null,
+      "posted_relative": "Today",
+      "type": "Full-time",
+      "salary": null,
+      "location": "Oklahoma City, Oklahoma",
+      "work_setting": null,
+      "skills": [],
+      "categories": [
+        "tech-job-board"
+      ],
+      "client": {
+        "company_name": "Boeing Company",
+        "company_profile_url": null,
+        "is_company": true,
+        "emails_in_text": [],
+        "websites_in_text": [],
+        "handles_in_text": {}
+      },
+      "scraped_at": "2026-12-31T20:01:11.607368+00:00",
+      "raw": null
+    },
+    {
+      "portal": "dice",
+      "external_id": "bb088285-c82f-4afd-8c8d-4bdc80d8d4ed",
+      "url": "https://www.dice.com/job-detail/bb088285-c82f-4afd-8c8d-4bdc80d8d4ed",
+      "title": "ESRI Software Engineer",
+      "description": null,
+      "posted_at": null,
+      "posted_relative": "Today",
+      "type": "Contract",
+      "salary": "USD85 - USD105",
+      "location": "District of Columbia",
+      "work_setting": null,
+      "skills": [],
+      "categories": [
+        "tech-job-board"
+      ],
+      "client": {
+        "company_name": "Randstad Digital",
+        "company_profile_url": "https://www.dice.com/company-profile/ee3855f3-d056-5325-bc31-ad5f53052a28?companyname=Randstad%20Digital",
+        "is_company": true,
+        "emails_in_text": [],
+        "websites_in_text": [],
+        "handles_in_text": {}
+      },
+      "scraped_at": "2026-12-31T20:01:11.609371+00:00",
+      "raw": null
+    },
+    {
+      "portal": "dice",
+      "external_id": "89a13bad-6d39-49be-84f7-287d814d1f17",
+      "url": "https://www.dice.com/job-detail/89a13bad-6d39-49be-84f7-287d814d1f17",
+      "title": "Software Engineer",
+      "description": null,
+      "posted_at": null,
+      "posted_relative": "Today",
+      "type": "Full-time",
+      "salary": "$74000 - $81000 per annum",
+      "location": "Broomfield, Colorado",
+      "work_setting": null,
+      "skills": [],
+      "categories": [
+        "tech-job-board"
+      ],
+      "client": {
+        "company_name": "Ledgent Technology",
+        "company_profile_url": "https://www.dice.com/company-profile/76758402-d590-59d0-86a1-606cb4e45a8b?companyname=Ledgent%20Technology",
+        "is_company": true,
+        "emails_in_text": [],
+        "websites_in_text": [],
+        "handles_in_text": {}
+      },
+      "scraped_at": "2026-12-31T20:01:11.611370+00:00",
+      "raw": null
+    },
+    {
+      "portal": "dice",
+      "external_id": "8be7cd62-55fd-4f84-91f6-b6b2a37c8375",
+      "url": "https://www.dice.com/job-detail/8be7cd62-55fd-4f84-91f6-b6b2a37c8375",
+      "title": "Software Engineer: Golang",
+      "description": null,
+      "posted_at": null,
+      "posted_relative": "Today",
+      "type": "Contract",
+      "salary": "$60 - $70 per hour",
+      "location": "Denver, Colorado",
+      "work_setting": null,
+      "skills": [],
+      "categories": [
+        "tech-job-board"
+      ],
+      "client": {
+        "company_name": "Bayside Solutions",
+        "company_profile_url": "https://www.dice.com/company-profile/8c48bcce-d29d-527e-8e75-aaea93e602ce?companyname=Bayside%20Solutions",
+        "is_company": true,
+        "emails_in_text": [],
+        "websites_in_text": [],
+        "handles_in_text": {}
+      },
+      "scraped_at": "2026-12-31T20:01:11.612654+00:00",
+      "raw": null
+    },
+    {
+      "portal": "dice",
+      "external_id": "f16f3c51-7c84-49ba-bd6a-62926351a62e",
+      "url": "https://www.dice.com/job-detail/f16f3c51-7c84-49ba-bd6a-62926351a62e",
+      "title": "Software Engineer III - C++/Python",
+      "description": null,
+      "posted_at": null,
+      "posted_relative": "Today",
+      "type": "Contract",
+      "salary": "$75.00 - $75 per hour",
+      "location": "Sunnyvale, California",
+      "work_setting": null,
+      "skills": [],
+      "categories": [
+        "tech-job-board"
+      ],
+      "client": {
+        "company_name": "BCforward",
+        "company_profile_url": "https://www.dice.com/company-profile/2240c038-e2de-57f4-a3b9-d4ea94d46434?companyname=BCforward",
+        "is_company": true,
+        "emails_in_text": [],
+        "websites_in_text": [],
+        "handles_in_text": {}
+      },
+      "scraped_at": "2026-12-31T20:01:11.614483+00:00",
+      "raw": null
+    },
+    {
+      "portal": "dice",
+      "external_id": "f88532ae-81fd-4ff3-86da-670178a5f11b",
+      "url": "https://www.dice.com/job-detail/f88532ae-81fd-4ff3-86da-670178a5f11b",
+      "title": "Software Engineer",
+      "description": null,
+      "posted_at": null,
+      "posted_relative": "Today",
+      "type": "Full-time",
+      "salary": "USD 50.00 - 75.00 per hour",
+      "location": "Reston, Virginia",
+      "work_setting": null,
+      "skills": [],
+      "categories": [
+        "tech-job-board"
+      ],
+      "client": {
+        "company_name": "Actalent",
+        "company_profile_url": "https://www.dice.com/company-profile/c428a470-e64c-4c97-b0bf-dd60836fec6f?companyname=Actalent",
+        "is_company": true,
+        "emails_in_text": [],
+        "websites_in_text": [],
+        "handles_in_text": {}
+      },
+      "scraped_at": "2026-12-31T07:37:44.646652+00:00",
+      "raw": null
+    },
+    {
+      "portal": "dice",
+      "external_id": "c7df08d2-3dba-4b6d-81a9-537a24dc8af7",
+      "url": "https://www.dice.com/job-detail/c7df08d2-3dba-4b6d-81a9-537a24dc8af7",
+      "title": "Senior Software Engineer",
+      "description": null,
+      "posted_at": null,
+      "posted_relative": "Today",
+      "type": "Contract",
+      "salary": "$65 - $70 per hour",
+      "location": "Boston, Massachusetts",
+      "work_setting": null,
+      "skills": [],
+      "categories": [
+        "tech-job-board"
+      ],
+      "client": {
+        "company_name": "Dexian LLC",
+        "company_profile_url": "https://www.dice.com/company-profile/dcacec2d-98cd-50f4-9e8e-2f67051c4c3c?companyname=Dexian%20LLC",
+        "is_company": true,
+        "emails_in_text": [],
+        "websites_in_text": [],
+        "handles_in_text": {}
+      },
+      "scraped_at": "2026-12-31T20:01:11.616396+00:00",
+      "raw": null
+    },
+    {
+      "portal": "dice",
+      "external_id": "8b89d18f-d16c-4262-abf2-0447185f7a18",
+      "url": "https://www.dice.com/job-detail/8b89d18f-d16c-4262-abf2-0447185f7a18",
+      "title": "Software Engineer",
+      "description": "As the world’s first and largest specialized talent solutions and business consulting firm, our mission is to positively change people's lives. As a Robert Half employee you’ll have opportunities to advance your career while helping candidates and businesses find the jobs and talent they need to succeed.\nRobert Half is America’s top staffing agency, dedicated to helping talented people like you find rewarding temporary and full-time jobs with today’s leading companies. Our staffing experts work closely with local hiring managers and use AI-powered matching technology to find opportunities that match your skills and professional goals. With decades of experience in placing accounting, finance, administrative, technology, creative, marketing and legal professionals, we’ll help ensure your next career move is a successful one.",
+      "posted_at": null,
+      "posted_relative": "Today",
+      "type": "Full-time",
+      "salary": "USD 120,000.00 - 140,000.00 per year",
+      "location": "Edina, Minnesota",
+      "work_setting": null,
+      "skills": [],
+      "categories": [
+        "tech-job-board"
+      ],
+      "client": {
+        "company_name": "Robert Half",
+        "company_profile_url": "https://www.dice.com/company-profile/8c2cf2a7-dcd7-42dc-b8d4-2b90acef1688?companyname=Robert%20Half",
+        "is_company": true,
+        "emails_in_text": [],
+        "websites_in_text": [],
+        "handles_in_text": {}
+      },
+      "scraped_at": "2026-12-31T07:37:46.422007+00:00",
+      "raw": null
+    },
+    {
+      "portal": "dice",
+      "external_id": "6d976866-7452-4f0d-ae5f-195263b31eb1",
+      "url": "https://www.dice.com/job-detail/6d976866-7452-4f0d-ae5f-195263b31eb1",
+      "title": "Software Engineer",
+      "description": null,
+      "posted_at": null,
+      "posted_relative": "Today",
+      "type": "Compensation information provided in the description",
+      "salary": null,
+      "location": "Huntsville, Alabama",
+      "work_setting": null,
+      "skills": [],
+      "categories": [
+        "tech-job-board"
+      ],
+      "client": {
+        "company_name": "Actalent",
+        "company_profile_url": "https://www.dice.com/company-profile/c428a470-e64c-4c97-b0bf-dd60836fec6f?companyname=Actalent",
+        "is_company": true,
+        "emails_in_text": [],
+        "websites_in_text": [],
+        "handles_in_text": {}
+      },
+      "scraped_at": "2026-12-31T07:37:47.385716+00:00",
+      "raw": null
+    },
+    {
+      "portal": "dice",
+      "external_id": "a4b47138-479c-46b5-b5f2-07c26132df60",
+      "url": "https://www.dice.com/job-detail/a4b47138-479c-46b5-b5f2-07c26132df60",
+      "title": "Backend Software Engineer (Java)",
+      "description": null,
+      "posted_at": null,
+      "posted_relative": "Today",
+      "type": "Contract",
+      "salary": "$60 - $70 per hour",
+      "location": "Seattle, Washington",
+      "work_setting": null,
+      "skills": [],
+      "categories": [
+        "tech-job-board"
+      ],
+      "client": {
+        "company_name": "Bayside Solutions",
+        "company_profile_url": "https://www.dice.com/company-profile/8c48bcce-d29d-527e-8e75-aaea93e602ce?companyname=Bayside%20Solutions",
+        "is_company": true,
+        "emails_in_text": [],
+        "websites_in_text": [],
+        "handles_in_text": {}
+      },
+      "scraped_at": "2026-12-31T20:01:11.620163+00:00",
+      "raw": null
+    },
+    {
+      "portal": "dice",
+      "external_id": "e35cb60d-9c03-4887-8a86-6ee42d60cc3e",
+      "url": "https://www.dice.com/job-detail/e35cb60d-9c03-4887-8a86-6ee42d60cc3e",
+      "title": "Senior Software Engineer",
+      "description": null,
+      "posted_at": null,
+      "posted_relative": "Today",
+      "type": "Contract",
+      "salary": null,
+      "location": "Boston, Massachusetts",
+      "work_setting": null,
+      "skills": [],
+      "categories": [
+        "tech-job-board"
+      ],
+      "client": {
+        "company_name": "Dexian LLC",
+        "company_profile_url": "https://www.dice.com/company-profile/dcacec2d-98cd-50f4-9e8e-2f67051c4c3c?companyname=Dexian%20LLC",
+        "is_company": true,
+        "emails_in_text": [],
+        "websites_in_text": [],
+        "handles_in_text": {}
+      },
+      "scraped_at": "2026-12-31T20:01:11.621859+00:00",
+      "raw": null
+    },
+    {
+      "portal": "dice",
+      "external_id": "2c7193f4-63b0-4871-8b75-b68ffb28df32",
+      "url": "https://www.dice.com/job-detail/2c7193f4-63b0-4871-8b75-b68ffb28df32",
+      "title": "Software Engineer",
+      "description": null,
+      "posted_at": null,
+      "posted_relative": "Today",
+      "type": "Full-time",
+      "salary": "USD 50.00 - 65.00 per hour",
+      "location": "Honolulu, Hawaii",
+      "work_setting": null,
+      "skills": [],
+      "categories": [
+        "tech-job-board"
+      ],
+      "client": {
+        "company_name": "TEKsystems c/o Allegis Group",
+        "company_profile_url": "https://www.dice.com/company-profile/aea6b5a1-27f5-4903-a17a-57671c2c58bc?companyname=TEKsystems%20c%2Fo%20Allegis%20Group",
+        "is_company": true,
+        "emails_in_text": [],
+        "websites_in_text": [],
+        "handles_in_text": {}
+      },
+      "scraped_at": "2026-12-31T07:37:50.392635+00:00",
+      "raw": null
+    },
+    {
+      "portal": "dice",
+      "external_id": "d8eebd23-bd88-479b-a4a0-37adfb182360",
+      "url": "https://www.dice.com/job-detail/d8eebd23-bd88-479b-a4a0-37adfb182360",
+      "title": "Senior Software Engineer",
+      "description": null,
+      "posted_at": null,
+      "posted_relative": "Today",
+      "type": "Contract",
+      "salary": null,
+      "location": "Merrimack, New Hampshire",
+      "work_setting": null,
+      "skills": [],
+      "categories": [
+        "tech-job-board"
+      ],
+      "client": {
+        "company_name": "Dexian LLC",
+        "company_profile_url": "https://www.dice.com/company-profile/dcacec2d-98cd-50f4-9e8e-2f67051c4c3c?companyname=Dexian%20LLC",
+        "is_company": true,
+        "emails_in_text": [],
+        "websites_in_text": [],
+        "handles_in_text": {}
+      },
+      "scraped_at": "2026-12-31T20:01:11.623505+00:00",
+      "raw": null
+    },
+    {
+      "portal": "dice",
+      "external_id": "340537e7-4c07-443c-bd63-9eee8fef8f9b",
+      "url": "https://www.dice.com/job-detail/340537e7-4c07-443c-bd63-9eee8fef8f9b",
+      "title": "Software Engineer",
+      "description": "Founded in 1981, SGA is a technology and resource solutions provider with a national footprint and headquartered in the shadow of Wall Street. We’re a certified women-owned business. We provide contingent staffing, direct placement, and professional and managed services to transform businesses and evolve careers. We’re small enough to tailor our services to each client and big enough to deliver for some of the world’s largest employers. Our professionals are experts in areas such as IT, finance, accounting, risk, and clinical.\nSGA provides contingent staffing, direct placement, and professional and managed services nationwide for Fortune 500 companies, mid-size businesses and select startups.\nOur core skillsets include all areas of technology – business & data analysis, cyber & network security, database administration, development & architecture, infrastructure, program & project management, quality assurance & testing. We also deliver talent across professional business functions such as finance, accounting, risk, and clinical.\nOur Professional & Managed Services team delivers IT projects through onshore, offshore and hybrid delivery models. We develop software products, modernize applications, add features, and integrate and maintain systems. Our scope covers, among others, complex application suites, data management and visualizations, machine learning and mobile applications.",
+      "posted_at": null,
+      "posted_relative": "Today",
+      "type": "Contract",
+      "salary": "USD 76.00 - 81.00 per hour",
+      "location": "Rockville, Maryland",
+      "work_setting": null,
+      "skills": [],
+      "categories": [
+        "tech-job-board"
+      ],
+      "client": {
+        "company_name": "Software Guidance & Assistance",
+        "company_profile_url": "https://www.dice.com/company-profile/7e72b11a-c62f-584b-96e8-f0113d8e5782?companyname=Software%20Guidance%20%26%20Assistance",
+        "is_company": true,
+        "emails_in_text": [],
+        "websites_in_text": [],
+        "handles_in_text": {}
+      },
+      "scraped_at": "2026-12-31T07:37:52.500927+00:00",
+      "raw": null
+    },
+    {
+      "portal": "dice",
+      "external_id": "9b0c949f-4611-48bc-957e-4fcb45af9b57",
+      "url": "https://www.dice.com/job-detail/9b0c949f-4611-48bc-957e-4fcb45af9b57",
+      "title": "Software Engineer in Test",
+      "description": null,
+      "posted_at": null,
+      "posted_relative": "Today",
+      "type": "Contract",
+      "salary": "$60.00 - $65.00 per hour",
+      "location": "Durham, North Carolina",
+      "work_setting": null,
+      "skills": [],
+      "categories": [
+        "tech-job-board"
+      ],
+      "client": {
+        "company_name": "Mastech",
+        "company_profile_url": "https://www.dice.com/company-profile/657e0d92-7a2d-530f-9649-1d6feb982cb6?companyname=Mastech",
+        "is_company": true,
+        "emails_in_text": [],
+        "websites_in_text": [],
+        "handles_in_text": {}
+      },
+      "scraped_at": "2026-12-31T20:01:11.624598+00:00",
+      "raw": null
+    },
+    {
+      "portal": "dice",
+      "external_id": "29cd163a-d3a2-49b1-b683-d54d95ce767b",
+      "url": "https://www.dice.com/job-detail/29cd163a-d3a2-49b1-b683-d54d95ce767b",
+      "title": "Software Engineer",
+      "description": null,
+      "posted_at": null,
+      "posted_relative": "Today",
+      "type": "Compensation information provided in the description",
+      "salary": null,
+      "location": "Palo Alto, California",
+      "work_setting": null,
+      "skills": [],
+      "categories": [
+        "tech-job-board"
+      ],
+      "client": {
+        "company_name": "TEKsystems c/o Allegis Group",
+        "company_profile_url": "https://www.dice.com/company-profile/aea6b5a1-27f5-4903-a17a-57671c2c58bc?companyname=TEKsystems%20c%2Fo%20Allegis%20Group",
+        "is_company": true,
+        "emails_in_text": [],
+        "websites_in_text": [],
+        "handles_in_text": {}
+      },
+      "scraped_at": "2026-12-31T19:59:33.768642+00:00",
+      "raw": null
+    },
+    {
+      "portal": "dice",
+      "external_id": "8f439cb0-be34-415a-9889-9977c44ea1bb",
+      "url": "https://www.dice.com/job-detail/8f439cb0-be34-415a-9889-9977c44ea1bb",
+      "title": "Software Engineer III (C++)",
+      "description": null,
+      "posted_at": null,
+      "posted_relative": "Today",
+      "type": "Contract",
+      "salary": "$80.00 - $80 per hour",
+      "location": "Burlingame, California",
+      "work_setting": null,
+      "skills": [],
+      "categories": [
+        "tech-job-board"
+      ],
+      "client": {
+        "company_name": "BCforward",
+        "company_profile_url": "https://www.dice.com/company-profile/2240c038-e2de-57f4-a3b9-d4ea94d46434?companyname=BCforward",
+        "is_company": true,
+        "emails_in_text": [],
+        "websites_in_text": [],
+        "handles_in_text": {}
+      },
+      "scraped_at": "2026-12-31T20:01:11.633559+00:00",
+      "raw": null
+    },
+    {
+      "portal": "dice",
+      "external_id": "97104bcd-d8af-40b3-b79f-7535589db480",
+      "url": "https://www.dice.com/job-detail/97104bcd-d8af-40b3-b79f-7535589db480",
+      "title": "Sr Fullstack Software Engineer",
+      "description": null,
+      "posted_at": null,
+      "posted_relative": "Today",
+      "type": "Contract",
+      "salary": "$60 - $70 per hour",
+      "location": "Burbank, California",
+      "work_setting": null,
+      "skills": [],
+      "categories": [
+        "tech-job-board"
+      ],
+      "client": {
+        "company_name": "STAND 8",
+        "company_profile_url": "https://www.dice.com/company-profile/f6fe645a-cbd1-58af-9d23-d2c470de40a3?companyname=STAND%208",
+        "is_company": true,
+        "emails_in_text": [],
+        "websites_in_text": [],
+        "handles_in_text": {}
+      },
+      "scraped_at": "2026-12-31T19:59:33.770058+00:00",
+      "raw": null
+    },
+    {
+      "portal": "dice",
+      "external_id": "2c25b1f7-9b10-4249-83e2-6a3313ec85d3",
+      "url": "https://www.dice.com/job-detail/2c25b1f7-9b10-4249-83e2-6a3313ec85d3",
+      "title": "Software Engineer",
+      "description": "SAIC\n® is a premier mission integrator focused on advancing the power of technology and innovation to serve and protect our world. Our robust portfolio of offerings across the defense, space, intelligence, and civilian markets includes secure high-end solutions in mission IT, enterprise IT, engineering services, and professional services. We integrate emerging technology, rapidly and securely, into mission critical operations that modernize and enable critical national imperatives.\nWe are approximately 23,000 strong; driven by mission, united by purpose, and inspired by opportunities. Headquartered in Reston, Virginia, SAIC has annual revenues of approximately $7.3 billion.​​​ For more information, visit\nsaic.com\n. For ongoing news, please visit our\nnewsroom\n.",
+      "posted_at": null,
+      "posted_relative": "Today",
+      "type": "Full-time",
+      "salary": "USD 120,001.00 - 160,000.00 per year",
+      "location": "El Segundo, California",
+      "work_setting": null,
+      "skills": [],
+      "categories": [
+        "tech-job-board"
+      ],
+      "client": {
+        "company_name": "SAIC",
+        "company_profile_url": "https://www.dice.com/company-profile/9340a448-31ef-57db-9452-d55b0f3675cf?companyname=SAIC",
+        "is_company": true,
+        "emails_in_text": [],
+        "websites_in_text": [
+          "saic.com"
+        ],
+        "handles_in_text": {}
+      },
+      "scraped_at": "2026-12-31T08:47:02.726472+00:00",
+      "raw": null
+    },
+    {
+      "portal": "dice",
+      "external_id": "fb52734e-45f2-4fb6-a963-462264c60644",
+      "url": "https://www.dice.com/job-detail/fb52734e-45f2-4fb6-a963-462264c60644",
+      "title": "Software Engineer",
+      "description": null,
+      "posted_at": null,
+      "posted_relative": "Today",
+      "type": "Full-time",
+      "salary": "USD 50.00 - 75.00 per hour",
+      "location": "Reston, Virginia",
+      "work_setting": null,
+      "skills": [],
+      "categories": [
+        "tech-job-board"
+      ],
+      "client": {
+        "company_name": "Actalent",
+        "company_profile_url": "https://www.dice.com/company-profile/c428a470-e64c-4c97-b0bf-dd60836fec6f?companyname=Actalent",
+        "is_company": true,
+        "emails_in_text": [],
+        "websites_in_text": [],
+        "handles_in_text": {}
+      },
+      "scraped_at": "2026-12-31T12:34:41.253004+00:00",
+      "raw": null
+    },
+    {
+      "portal": "dice",
+      "external_id": "df39ad8a-b9b9-4ae8-8317-a18c78ef0eb5",
+      "url": "https://www.dice.com/job-detail/df39ad8a-b9b9-4ae8-8317-a18c78ef0eb5",
+      "title": "Software Engineer",
+      "description": null,
+      "posted_at": null,
+      "posted_relative": "Today",
+      "type": "Full-time",
+      "salary": "USD 60,000.00 - 102,000.00 per year",
+      "location": "Rome, New York",
+      "work_setting": null,
+      "skills": [],
+      "categories": [
+        "tech-job-board"
+      ],
+      "client": {
+        "company_name": "Actalent",
+        "company_profile_url": "https://www.dice.com/company-profile/c428a470-e64c-4c97-b0bf-dd60836fec6f?companyname=Actalent",
+        "is_company": true,
+        "emails_in_text": [],
+        "websites_in_text": [],
+        "handles_in_text": {}
+      },
+      "scraped_at": "2026-12-31T12:34:41.254950+00:00",
+      "raw": null
+    },
+    {
+      "portal": "dice",
+      "external_id": "7fa5e05f-9a37-42c9-a646-16d7da942e3a",
+      "url": "https://www.dice.com/job-detail/7fa5e05f-9a37-42c9-a646-16d7da942e3a",
+      "title": "Software Engineer",
+      "description": null,
+      "posted_at": null,
+      "posted_relative": "Today",
+      "type": "Full-time",
+      "salary": "USD 50.00 - 75.00 per hour",
+      "location": "Reston, Virginia",
+      "work_setting": null,
+      "skills": [],
+      "categories": [
+        "tech-job-board"
+      ],
+      "client": {
+        "company_name": "Actalent",
+        "company_profile_url": "https://www.dice.com/company-profile/c428a470-e64c-4c97-b0bf-dd60836fec6f?companyname=Actalent",
+        "is_company": true,
+        "emails_in_text": [],
+        "websites_in_text": [],
+        "handles_in_text": {}
+      },
+      "scraped_at": "2026-12-31T12:34:41.255571+00:00",
+      "raw": null
+    },
+    {
+      "portal": "dice",
+      "external_id": "ced527df-c39a-4958-8a4e-c559b7b1d6e8",
+      "url": "https://www.dice.com/job-detail/ced527df-c39a-4958-8a4e-c559b7b1d6e8",
+      "title": "Software Engineer",
+      "description": null,
+      "posted_at": null,
+      "posted_relative": "Today",
+      "type": "Full-time",
+      "salary": "USD 100,000.00 - 170,000.00 per year",
+      "location": "Arlington, Virginia",
+      "work_setting": null,
+      "skills": [],
+      "categories": [
+        "tech-job-board"
+      ],
+      "client": {
+        "company_name": "Jobot",
+        "company_profile_url": "https://www.dice.com/company-profile/1fe51e5d-d563-4d82-9928-351f47c55576?companyname=Jobot",
+        "is_company": true,
+        "emails_in_text": [],
+        "websites_in_text": [],
+        "handles_in_text": {}
+      },
+      "scraped_at": "2026-12-31T20:01:11.601488+00:00",
+      "raw": null
+    },
+    {
+      "portal": "dice",
+      "external_id": "ca6d50b5-f3e6-4aae-8cdb-4dac436f81ff",
+      "url": "https://www.dice.com/job-detail/ca6d50b5-f3e6-4aae-8cdb-4dac436f81ff",
+      "title": "Software Engineer",
+      "description": "Booz Allen is an advanced technology company. We build commercial-grade products and solutions for America’s most critical defense, civil, and national security priorities.\nWe build advanced technology that protects America at the frontlines to the seabed, to space. When you ask our employees what makes that possible—and what they appreciate most about working here—it’s always the people.\nBecause we don’t just build tech. Assembled by creative thinkers, problem solvers, and collaborators, we build teams that know the mission and are rooted in a culture of heart and performance. It’s in our code.",
+      "posted_at": null,
+      "posted_relative": "Today",
+      "type": "Full-time",
+      "salary": "USD 69,400.00 - 158,000.00 per year",
+      "location": "Hybrid in Fayetteville, North Carolina",
+      "work_setting": null,
+      "skills": [],
+      "categories": [
+        "tech-job-board"
+      ],
+      "client": {
+        "company_name": "Booz Allen Hamilton",
+        "company_profile_url": "https://www.dice.com/company-profile/3ea34b07-fec0-5f54-a0e9-202d447a70d7?companyname=Booz%20Allen%20Hamilton",
+        "is_company": true,
+        "emails_in_text": [],
+        "websites_in_text": [],
+        "handles_in_text": {}
+      },
+      "scraped_at": "2026-12-31T10:13:54.396244+00:00",
+      "raw": null
+    },
+    {
+      "portal": "dice",
+      "external_id": "aa525c9f-7af7-487e-b8b6-e8b4d9fab0d6",
+      "url": "https://www.dice.com/job-detail/aa525c9f-7af7-487e-b8b6-e8b4d9fab0d6",
+      "title": "Software Engineer",
+      "description": "Booz Allen is an advanced technology company. We build commercial-grade products and solutions for America’s most critical defense, civil, and national security priorities.\nWe build advanced technology that protects America at the frontlines to the seabed, to space. When you ask our employees what makes that possible—and what they appreciate most about working here—it’s always the people.\nBecause we don’t just build tech. Assembled by creative thinkers, problem solvers, and collaborators, we build teams that know the mission and are rooted in a culture of heart and performance. It’s in our code.",
+      "posted_at": null,
+      "posted_relative": "Today",
+      "type": "Full-time",
+      "salary": "USD 69,300.00 - 158,000.00 per year",
+      "location": "Hybrid in Rome, New York",
+      "work_setting": null,
+      "skills": [],
+      "categories": [
+        "tech-job-board"
+      ],
+      "client": {
+        "company_name": "Booz Allen Hamilton",
+        "company_profile_url": "https://www.dice.com/company-profile/3ea34b07-fec0-5f54-a0e9-202d447a70d7?companyname=Booz%20Allen%20Hamilton",
+        "is_company": true,
+        "emails_in_text": [],
+        "websites_in_text": [],
+        "handles_in_text": {}
+      },
+      "scraped_at": "2026-12-31T10:13:55.297245+00:00",
+      "raw": null
+    },
+    {
+      "portal": "dice",
+      "external_id": "b08656db-41b6-4fe2-b953-43ef63a9da38",
+      "url": "https://www.dice.com/job-detail/b08656db-41b6-4fe2-b953-43ef63a9da38",
+      "title": "Software Engineer: IV (Lead)",
+      "description": null,
+      "posted_at": null,
+      "posted_relative": "Today",
+      "type": "Contract",
+      "salary": "$50 - $70 per hour",
+      "location": "Minneapolis, Minnesota",
+      "work_setting": null,
+      "skills": [],
+      "categories": [
+        "tech-job-board"
+      ],
+      "client": {
+        "company_name": "BCforward",
+        "company_profile_url": "https://www.dice.com/company-profile/2240c038-e2de-57f4-a3b9-d4ea94d46434?companyname=BCforward",
+        "is_company": true,
+        "emails_in_text": [],
+        "websites_in_text": [],
+        "handles_in_text": {}
+      },
+      "scraped_at": "2026-12-31T12:34:39.835263+00:00",
+      "raw": null
+    },
+    {
+      "portal": "dice",
+      "external_id": "3f710b12-4f0c-4ccb-baf8-9b607a862cc6",
+      "url": "https://www.dice.com/job-detail/3f710b12-4f0c-4ccb-baf8-9b607a862cc6",
+      "title": "Software Engineer",
+      "description": null,
+      "posted_at": null,
+      "posted_relative": "Today",
+      "type": "Full-time",
+      "salary": "USD 120,000.00 - 150,000.00 per year",
+      "location": "No location provided",
+      "work_setting": null,
+      "skills": [],
+      "categories": [
+        "tech-job-board"
+      ],
+      "client": {
+        "company_name": "Jobot",
+        "company_profile_url": "https://www.dice.com/company-profile/1fe51e5d-d563-4d82-9928-351f47c55576?companyname=Jobot",
+        "is_company": true,
+        "emails_in_text": [],
+        "websites_in_text": [],
+        "handles_in_text": {}
+      },
+      "scraped_at": "2026-12-31T20:01:11.625592+00:00",
+      "raw": null
+    },
+    {
+      "portal": "dice",
+      "external_id": "cc035dd0-a4f0-4df2-be98-76744c43ac9e",
+      "url": "https://www.dice.com/job-detail/cc035dd0-a4f0-4df2-be98-76744c43ac9e",
+      "title": "Software Engineer in Test",
+      "description": null,
+      "posted_at": null,
+      "posted_relative": "Today",
+      "type": "Contract",
+      "salary": "$60 - $62 per hour",
+      "location": "Smithfield, Rhode Island",
+      "work_setting": null,
+      "skills": [],
+      "categories": [
+        "tech-job-board"
+      ],
+      "client": {
+        "company_name": "Dexian LLC",
+        "company_profile_url": "https://www.dice.com/company-profile/dcacec2d-98cd-50f4-9e8e-2f67051c4c3c?companyname=Dexian%20LLC",
+        "is_company": true,
+        "emails_in_text": [],
+        "websites_in_text": [],
+        "handles_in_text": {}
+      },
+      "scraped_at": "2026-12-31T19:59:33.770808+00:00",
+      "raw": null
+    },
+    {
+      "portal": "dice",
+      "external_id": "0ebc35c1-f965-459c-875e-95890276f6a0",
+      "url": "https://www.dice.com/job-detail/0ebc35c1-f965-459c-875e-95890276f6a0",
+      "title": "Backend Platform Software Engineer",
+      "description": null,
+      "posted_at": null,
+      "posted_relative": "Today",
+      "type": "Full-time",
+      "salary": "USD160,000 - USD200,000",
+      "location": "Seattle, Washington",
+      "work_setting": null,
+      "skills": [],
+      "categories": [
+        "tech-job-board"
+      ],
+      "client": {
+        "company_name": "Randstad Digital",
+        "company_profile_url": "https://www.dice.com/company-profile/ee3855f3-d056-5325-bc31-ad5f53052a28?companyname=Randstad%20Digital",
+        "is_company": true,
+        "emails_in_text": [],
+        "websites_in_text": [],
+        "handles_in_text": {}
+      },
+      "scraped_at": "2026-12-31T19:59:33.771489+00:00",
+      "raw": null
+    },
+    {
+      "portal": "dice",
+      "external_id": "92f48d56-b0a4-48ba-92fc-682a5c644bbf",
+      "url": "https://www.dice.com/job-detail/92f48d56-b0a4-48ba-92fc-682a5c644bbf",
+      "title": "Senior Full Stack Software Engineer (AWS)",
+      "description": null,
+      "posted_at": null,
+      "posted_relative": "Today",
+      "type": "Contract",
+      "salary": "USD55 - USD65",
+      "location": "District of Columbia",
+      "work_setting": null,
+      "skills": [],
+      "categories": [
+        "tech-job-board"
+      ],
+      "client": {
+        "company_name": "Randstad Digital",
+        "company_profile_url": "https://www.dice.com/company-profile/ee3855f3-d056-5325-bc31-ad5f53052a28?companyname=Randstad%20Digital",
+        "is_company": true,
+        "emails_in_text": [],
+        "websites_in_text": [],
+        "handles_in_text": {}
+      },
+      "scraped_at": "2026-12-31T19:59:33.772129+00:00",
+      "raw": null
+    },
+    {
+      "portal": "dice",
+      "external_id": "654672e0-912c-434a-bfb5-ad66c6d10e80",
+      "url": "https://www.dice.com/job-detail/654672e0-912c-434a-bfb5-ad66c6d10e80",
+      "title": "Software Engineer V - OpenCV",
+      "description": null,
+      "posted_at": null,
+      "posted_relative": "Today",
+      "type": "Contract",
+      "salary": "$78.00 - $78 per hour",
+      "location": "Seattle, Washington",
+      "work_setting": null,
+      "skills": [],
+      "categories": [
+        "tech-job-board"
+      ],
+      "client": {
+        "company_name": "BCforward",
+        "company_profile_url": "https://www.dice.com/company-profile/2240c038-e2de-57f4-a3b9-d4ea94d46434?companyname=BCforward",
+        "is_company": true,
+        "emails_in_text": [],
+        "websites_in_text": [],
+        "handles_in_text": {}
+      },
+      "scraped_at": "2026-12-31T19:59:33.772846+00:00",
+      "raw": null
+    },
+    {
+      "portal": "dice",
+      "external_id": "d9b7cf34-5812-4dc1-b193-80d10514e2f4",
+      "url": "https://www.dice.com/job-detail/d9b7cf34-5812-4dc1-b193-80d10514e2f4",
+      "title": "Software Engineer",
+      "description": null,
+      "posted_at": null,
+      "posted_relative": "Today",
+      "type": "Full-time",
+      "salary": "$70 - $100 per hour",
+      "location": "Moorestown, New Jersey",
+      "work_setting": null,
+      "skills": [],
+      "categories": [
+        "tech-job-board"
+      ],
+      "client": {
+        "company_name": "Apex Systems",
+        "company_profile_url": "https://www.dice.com/company-profile/a1d7df75-e170-5701-a217-dd7e780f4b48?companyname=Apex%20Systems",
+        "is_company": true,
+        "emails_in_text": [],
+        "websites_in_text": [],
+        "handles_in_text": {}
+      },
+      "scraped_at": "2026-12-31T19:59:35.696196+00:00",
+      "raw": null
+    },
+    {
+      "portal": "dice",
+      "external_id": "12b0ad8f-621f-4c73-9966-4514ab58114e",
+      "url": "https://www.dice.com/job-detail/12b0ad8f-621f-4c73-9966-4514ab58114e",
+      "title": "Senior Pega Software Engineer",
+      "description": null,
+      "posted_at": null,
+      "posted_relative": "Today",
+      "type": "Depends on Experience",
+      "salary": null,
+      "location": "Hybrid in Alpharetta, Georgia",
+      "work_setting": null,
+      "skills": [],
+      "categories": [
+        "tech-job-board"
+      ],
+      "client": {
+        "company_name": "RapidIT, Inc",
+        "company_profile_url": "https://www.dice.com/company-profile/7fc92c5b-cdec-59b2-bcfa-af3b12446484?companyname=RapidIT%2C%20Inc",
+        "is_company": true,
+        "emails_in_text": [],
+        "websites_in_text": [],
+        "handles_in_text": {}
+      },
+      "scraped_at": "2026-12-31T19:59:35.698394+00:00",
+      "raw": null
+    },
+    {
+      "portal": "dice",
+      "external_id": "e819cd07-8315-46e3-810c-0b04b07cec22",
+      "url": "https://www.dice.com/job-detail/e819cd07-8315-46e3-810c-0b04b07cec22",
+      "title": "Full stack Engineer",
+      "description": null,
+      "posted_at": null,
+      "posted_relative": null,
+      "type": "Depends on Experience",
+      "salary": null,
+      "location": "Photon",
+      "work_setting": null,
+      "skills": [],
+      "categories": [
+        "tech-job-board"
+      ],
+      "client": {
+        "company_name": null,
+        "company_profile_url": "https://www.dice.com/company-profile/86e6f6e9-556e-59d8-a109-e78c232538e8?companyname=Photon",
+        "is_company": true,
+        "emails_in_text": [],
+        "websites_in_text": [],
+        "handles_in_text": {}
+      },
+      "scraped_at": "2026-12-31T20:01:11.636493+00:00",
+      "raw": null
+    },
+    {
+      "portal": "dice",
+      "external_id": "45ad0203-701c-4335-a786-e07a92746683",
+      "url": "https://www.dice.com/job-detail/45ad0203-701c-4335-a786-e07a92746683",
+      "title": "Senior Full Stack Java Developer",
+      "description": null,
+      "posted_at": null,
+      "posted_relative": null,
+      "type": "100000 - 110000",
+      "salary": null,
+      "location": "Photon",
+      "work_setting": null,
+      "skills": [],
+      "categories": [
+        "tech-job-board"
+      ],
+      "client": {
+        "company_name": null,
+        "company_profile_url": "https://www.dice.com/company-profile/86e6f6e9-556e-59d8-a109-e78c232538e8?companyname=Photon",
+        "is_company": true,
+        "emails_in_text": [],
+        "websites_in_text": [],
+        "handles_in_text": {}
+      },
+      "scraped_at": "2026-12-31T20:01:11.639103+00:00",
+      "raw": null
+    },
+    {
+      "portal": "dice",
+      "external_id": "f2ed5ca1-82a1-44e1-b954-692bc7f1919f",
+      "url": "https://www.dice.com/job-detail/f2ed5ca1-82a1-44e1-b954-692bc7f1919f",
+      "title": "Principal Data and Integration Engineer",
+      "description": null,
+      "posted_at": null,
+      "posted_relative": null,
+      "type": "Full-time",
+      "salary": "USD 105,230.00 - 178,890.00 per year",
+      "location": "Magellan Health Services",
+      "work_setting": null,
+      "skills": [],
+      "categories": [
+        "tech-job-board"
+      ],
+      "client": {
+        "company_name": null,
+        "company_profile_url": "https://www.dice.com/company-profile/98073152-1c5f-4cd0-851a-cdcdcfccc42d?companyname=Magellan%20Health%20Services",
+        "is_company": true,
+        "emails_in_text": [],
+        "websites_in_text": [],
+        "handles_in_text": {}
+      },
+      "scraped_at": "2026-12-31T20:01:11.641877+00:00",
+      "raw": null
+    },
+    {
+      "portal": "dice",
+      "external_id": "0a138ccc-c6e4-412e-b6c7-848bf42a70af",
+      "url": "https://www.dice.com/job-detail/0a138ccc-c6e4-412e-b6c7-848bf42a70af",
+      "title": "Senior Software Engineer - Java",
+      "description": null,
+      "posted_at": null,
+      "posted_relative": null,
+      "type": "Full-time",
+      "salary": "$50 - $62 per hour",
+      "location": "Apex Systems",
+      "work_setting": null,
+      "skills": [],
+      "categories": [
+        "tech-job-board"
+      ],
+      "client": {
+        "company_name": null,
+        "company_profile_url": "https://www.dice.com/company-profile/a1d7df75-e170-5701-a217-dd7e780f4b48?companyname=Apex%20Systems",
+        "is_company": true,
+        "emails_in_text": [],
+        "websites_in_text": [],
+        "handles_in_text": {}
+      },
+      "scraped_at": "2026-12-31T20:01:11.643892+00:00",
+      "raw": null
+    },
+    {
+      "portal": "dice",
+      "external_id": "113fcff5-4548-4e13-b568-445b6db6747b",
+      "url": "https://www.dice.com/job-detail/113fcff5-4548-4e13-b568-445b6db6747b",
+      "title": "Software Engineer II",
+      "description": null,
+      "posted_at": null,
+      "posted_relative": "Today",
+      "type": "Contract",
+      "salary": "$60.00 - $60 per hour",
+      "location": "No location provided",
+      "work_setting": null,
+      "skills": [],
+      "categories": [
+        "tech-job-board"
+      ],
+      "client": {
+        "company_name": "BCforward",
+        "company_profile_url": "https://www.dice.com/company-profile/2240c038-e2de-57f4-a3b9-d4ea94d46434?companyname=BCforward",
+        "is_company": true,
+        "emails_in_text": [],
+        "websites_in_text": [],
+        "handles_in_text": {}
+      },
+      "scraped_at": "2026-12-31T19:59:35.700457+00:00",
+      "raw": null
+    },
+    {
+      "portal": "dice",
+      "external_id": "f0d2234a-2ed5-4aba-b849-d7034e6cfc40",
+      "url": "https://www.dice.com/job-detail/f0d2234a-2ed5-4aba-b849-d7034e6cfc40",
+      "title": "Backend Software Engineer",
+      "description": null,
+      "posted_at": null,
+      "posted_relative": "Today",
+      "type": "Depends on Experience",
+      "salary": null,
+      "location": "New York, New York",
+      "work_setting": null,
+      "skills": [],
+      "categories": [
+        "tech-job-board"
+      ],
+      "client": {
+        "company_name": "Incipient Corp.",
+        "company_profile_url": "https://www.dice.com/company-profile/d30e7298-da25-55ae-af20-15805e7c8838?companyname=Incipient%20Corp.",
+        "is_company": true,
+        "emails_in_text": [],
+        "websites_in_text": [],
+        "handles_in_text": {}
+      },
+      "scraped_at": "2026-12-31T20:01:14.210703+00:00",
+      "raw": null
+    },
+    {
+      "portal": "dice",
+      "external_id": "a2d24849-b7ae-4920-aafa-22afb3352dc6",
+      "url": "https://www.dice.com/job-detail/a2d24849-b7ae-4920-aafa-22afb3352dc6",
+      "title": ".NET Software Engineer / Developer",
+      "description": null,
+      "posted_at": null,
+      "posted_relative": "Today",
+      "type": "Contract",
+      "salary": "USD45 - USD55",
+      "location": "Lisle, Illinois",
+      "work_setting": null,
+      "skills": [],
+      "categories": [
+        "tech-job-board"
+      ],
+      "client": {
+        "company_name": "Randstad Digital",
+        "company_profile_url": "https://www.dice.com/company-profile/ee3855f3-d056-5325-bc31-ad5f53052a28?companyname=Randstad%20Digital",
+        "is_company": true,
+        "emails_in_text": [],
+        "websites_in_text": [],
+        "handles_in_text": {}
+      },
+      "scraped_at": "2026-12-31T20:01:14.211728+00:00",
+      "raw": null
+    },
+    {
+      "portal": "dice",
+      "external_id": "5d8f2361-28c5-44a1-a5a8-ebb98aa2879e",
+      "url": "https://www.dice.com/job-detail/5d8f2361-28c5-44a1-a5a8-ebb98aa2879e",
+      "title": "software engineer",
+      "description": null,
+      "posted_at": null,
+      "posted_relative": "22d ago",
+      "type": "Depends on Experience",
+      "salary": null,
+      "location": "Hybrid in Lake Orion, Michigan",
+      "work_setting": null,
+      "skills": [],
+      "categories": [
+        "tech-job-board"
+      ],
+      "client": {
+        "company_name": "TECH Tammina",
+        "company_profile_url": "https://www.dice.com/company-profile/bcfc38b2-27ae-5302-823c-a7a432f2b33f?companyname=TECH%20Tammina",
+        "is_company": true,
+        "emails_in_text": [],
+        "websites_in_text": [],
+        "handles_in_text": {}
+      },
+      "scraped_at": "2026-12-31T20:01:14.212771+00:00",
+      "raw": null
+    },
+    {
+      "portal": "dice",
+      "external_id": "069d7cdc-a7b5-4210-a5e2-dd0d8866f81d",
+      "url": "https://www.dice.com/job-detail/069d7cdc-a7b5-4210-a5e2-dd0d8866f81d",
+      "title": "Lead Software Engineer",
+      "description": null,
+      "posted_at": null,
+      "posted_relative": "10d ago",
+      "type": "70 - 75",
+      "salary": null,
+      "location": "Hybrid in Los Angeles, California",
+      "work_setting": null,
+      "skills": [],
+      "categories": [
+        "tech-job-board"
+      ],
+      "client": {
+        "company_name": "WinMax Systems Corporation",
+        "company_profile_url": "https://www.dice.com/company-profile/daedacb9-d8a5-5c0a-8882-96312ed817c2?companyname=WinMax%20Systems%20Corporation",
+        "is_company": true,
+        "emails_in_text": [],
+        "websites_in_text": [],
+        "handles_in_text": {}
+      },
+      "scraped_at": "2026-12-31T20:01:14.213801+00:00",
+      "raw": null
+    },
+    {
+      "portal": "dice",
+      "external_id": "e5136217-ebf0-4566-97bd-bacbdb88fd89",
+      "url": "https://www.dice.com/job-detail/e5136217-ebf0-4566-97bd-bacbdb88fd89",
+      "title": "Software Engineer with Spring WebFlux and RxJava Exp",
+      "description": null,
+      "posted_at": null,
+      "posted_relative": "14d ago",
+      "type": "Depends on Experience",
+      "salary": null,
+      "location": "Fort Lauderdale, Florida",
+      "work_setting": null,
+      "skills": [],
+      "categories": [
+        "tech-job-board"
+      ],
+      "client": {
+        "company_name": "Tektree Systems Inc.",
+        "company_profile_url": "https://www.dice.com/company-profile/dda9786c-8a91-5e62-9312-8566c1cbd94e?companyname=Tektree%20Systems%20Inc.",
+        "is_company": true,
+        "emails_in_text": [],
+        "websites_in_text": [],
+        "handles_in_text": {}
+      },
+      "scraped_at": "2026-12-31T20:01:14.214830+00:00",
+      "raw": null
+    },
+    {
+      "portal": "dice",
+      "external_id": "fcd612fe-024a-46a7-8d72-4c523dc67fb1",
+      "url": "https://www.dice.com/job-detail/fcd612fe-024a-46a7-8d72-4c523dc67fb1",
+      "title": "Software Engineer III",
+      "description": null,
+      "posted_at": null,
+      "posted_relative": "8d ago",
+      "type": "Third Party, Contract",
+      "salary": "$63 - $83",
+      "location": "Hybrid in Sunnyvale, California",
+      "work_setting": null,
+      "skills": [],
+      "categories": [
+        "tech-job-board"
+      ],
+      "client": {
+        "company_name": "INSPYR Solutions",
+        "company_profile_url": "https://www.dice.com/company-profile/95115d34-b957-5cbd-a0b8-e76f071fed39?companyname=INSPYR%20Solutions",
+        "is_company": true,
+        "emails_in_text": [],
+        "websites_in_text": [],
+        "handles_in_text": {}
+      },
+      "scraped_at": "2026-12-31T20:01:14.215856+00:00",
+      "raw": null
+    },
+    {
+      "portal": "dice",
+      "external_id": "633d7cf8-cf52-4603-9fd3-3e2fdf400258",
+      "url": "https://www.dice.com/job-detail/633d7cf8-cf52-4603-9fd3-3e2fdf400258",
+      "title": "iOS Software Engineer, Artificial Intelligence (AI) Required, Work From Home - G",
+      "description": null,
+      "posted_at": null,
+      "posted_relative": "Today",
+      "type": "120000 - 175000",
+      "salary": null,
+      "location": "Remote",
+      "work_setting": null,
+      "skills": [],
+      "categories": [
+        "tech-job-board"
+      ],
+      "client": {
+        "company_name": "Next Step Systems",
+        "company_profile_url": "https://www.dice.com/company-profile/d65dd2e2-8674-54cd-bbff-7b39626c3f2e?companyname=Next%20Step%20Systems",
+        "is_company": true,
+        "emails_in_text": [],
+        "websites_in_text": [],
+        "handles_in_text": {}
+      },
+      "scraped_at": "2026-12-31T20:01:14.216886+00:00",
+      "raw": null
+    },
+    {
+      "portal": "dice",
+      "external_id": "a786ae71-5a7f-4cf5-ac3e-13a9ffb308ee",
+      "url": "https://www.dice.com/job-detail/a786ae71-5a7f-4cf5-ac3e-13a9ffb308ee",
+      "title": "Principal Software Engineer",
+      "description": null,
+      "posted_at": null,
+      "posted_relative": "21d ago",
+      "type": "Full-time, Third Party",
+      "salary": "$90000 - $120000",
+      "location": "Jacksonville, Florida",
+      "work_setting": null,
+      "skills": [],
+      "categories": [
+        "tech-job-board"
+      ],
+      "client": {
+        "company_name": "APN Consulting Inc",
+        "company_profile_url": "https://www.dice.com/company-profile/db773755-0a1b-54a9-8606-3c2df5fd15cb?companyname=APN%20Consulting%20Inc",
+        "is_company": true,
+        "emails_in_text": [],
+        "websites_in_text": [],
+        "handles_in_text": {}
+      },
+      "scraped_at": "2026-12-31T20:01:14.218221+00:00",
+      "raw": null
+    },
+    {
+      "portal": "dice",
+      "external_id": "017629a9-dcec-4731-953b-21e232aeb9c5",
+      "url": "https://www.dice.com/job-detail/017629a9-dcec-4731-953b-21e232aeb9c5",
+      "title": "CCS Principal Software Engineer",
+      "description": null,
+      "posted_at": null,
+      "posted_relative": "21d ago",
+      "type": "Full-time, Third Party",
+      "salary": "$90000 - $120000",
+      "location": "Jacksonville, Florida",
+      "work_setting": null,
+      "skills": [],
+      "categories": [
+        "tech-job-board"
+      ],
+      "client": {
+        "company_name": "APN Consulting Inc",
+        "company_profile_url": "https://www.dice.com/company-profile/db773755-0a1b-54a9-8606-3c2df5fd15cb?companyname=APN%20Consulting%20Inc",
+        "is_company": true,
+        "emails_in_text": [],
+        "websites_in_text": [],
+        "handles_in_text": {}
+      },
+      "scraped_at": "2026-12-31T20:01:14.220136+00:00",
+      "raw": null
+    },
+    {
+      "portal": "dice",
+      "external_id": "ff4ed269-b704-48ff-b5f3-7fe71bfbcd46",
+      "url": "https://www.dice.com/job-detail/ff4ed269-b704-48ff-b5f3-7fe71bfbcd46",
+      "title": "Lead Software Engineer - AI & Distributed Systems",
+      "description": null,
+      "posted_at": null,
+      "posted_relative": "Today",
+      "type": "Contract, Third Party",
+      "salary": null,
+      "location": "San Leandro, California",
+      "work_setting": null,
+      "skills": [],
+      "categories": [
+        "tech-job-board"
+      ],
+      "client": {
+        "company_name": "Technogen, Inc.",
+        "company_profile_url": "https://www.dice.com/company-profile/a67293b4-0646-5912-b7cb-4bd346db1eea?companyname=Technogen%2C%20Inc.",
+        "is_company": true,
+        "emails_in_text": [],
+        "websites_in_text": [],
+        "handles_in_text": {}
+      },
+      "scraped_at": "2026-12-31T20:01:14.221923+00:00",
+      "raw": null
+    },
+    {
+      "portal": "dice",
+      "external_id": "72ce5b4b-22b6-4bd4-9768-4ca0e1116e22",
+      "url": "https://www.dice.com/job-detail/72ce5b4b-22b6-4bd4-9768-4ca0e1116e22",
+      "title": "Software Engineer III",
+      "description": null,
+      "posted_at": null,
+      "posted_relative": "3d ago",
+      "type": "Depends on Experience",
+      "salary": null,
+      "location": "Irving, Texas",
+      "work_setting": null,
+      "skills": [],
+      "categories": [
+        "tech-job-board"
+      ],
+      "client": {
+        "company_name": "The Intersect Group",
+        "company_profile_url": "https://www.dice.com/company-profile/0a41c1c1-e95f-5eb3-b61b-3fd4b733a9a1?companyname=The%20Intersect%20Group",
+        "is_company": true,
+        "emails_in_text": [],
+        "websites_in_text": [],
+        "handles_in_text": {}
+      },
+      "scraped_at": "2026-12-31T20:01:14.223851+00:00",
+      "raw": null
+    },
+    {
+      "portal": "dice",
+      "external_id": "eff15055-8504-4e80-a6c3-4bd64a1a539d",
+      "url": "https://www.dice.com/job-detail/eff15055-8504-4e80-a6c3-4bd64a1a539d",
+      "title": "iOS Software Development Engineer",
+      "description": null,
+      "posted_at": null,
+      "posted_relative": "3d ago",
+      "type": "Depends on Experience",
+      "salary": null,
+      "location": "Philadelphia, Pennsylvania",
+      "work_setting": null,
+      "skills": [],
+      "categories": [
+        "tech-job-board"
+      ],
+      "client": {
+        "company_name": "Congensys Corp.",
+        "company_profile_url": "https://www.dice.com/company-profile/73a62ba1-58ce-47e0-89d0-433c3d5f13d4?companyname=Congensys%20Corp.",
+        "is_company": true,
+        "emails_in_text": [],
+        "websites_in_text": [],
+        "handles_in_text": {}
+      },
+      "scraped_at": "2026-12-31T20:01:14.225030+00:00",
+      "raw": null
+    },
+    {
+      "portal": "dice",
+      "external_id": "e40c4462-b8d4-4f4a-9322-f3a7b353388c",
+      "url": "https://www.dice.com/job-detail/e40c4462-b8d4-4f4a-9322-f3a7b353388c",
+      "title": "Software Dev Engineer IV",
+      "description": null,
+      "posted_at": null,
+      "posted_relative": "8d ago",
+      "type": "Contract, Third Party",
+      "salary": "$65 - $71",
+      "location": "Dallas, Texas",
+      "work_setting": null,
+      "skills": [],
+      "categories": [
+        "tech-job-board"
+      ],
+      "client": {
+        "company_name": "INSPYR Solutions",
+        "company_profile_url": "https://www.dice.com/company-profile/95115d34-b957-5cbd-a0b8-e76f071fed39?companyname=INSPYR%20Solutions",
+        "is_company": true,
+        "emails_in_text": [],
+        "websites_in_text": [],
+        "handles_in_text": {}
+      },
+      "scraped_at": "2026-12-31T20:01:14.227195+00:00",
+      "raw": null
+    },
+    {
+      "portal": "dice",
+      "external_id": "d74e9c8c-26ea-49ca-af2b-539386caf97b",
+      "url": "https://www.dice.com/job-detail/d74e9c8c-26ea-49ca-af2b-539386caf97b",
+      "title": "Software Engineer - test automation",
+      "description": null,
+      "posted_at": null,
+      "posted_relative": "9d ago",
+      "type": "Depends on Experience",
+      "salary": null,
+      "location": "Boston, Massachusetts",
+      "work_setting": null,
+      "skills": [],
+      "categories": [
+        "tech-job-board"
+      ],
+      "client": {
+        "company_name": "SoftPath Technologies LLC",
+        "company_profile_url": "https://www.dice.com/company-profile/89cce344-f345-5611-9023-1f1c8ac05ea8?companyname=SoftPath%20Technologies%20LLC",
+        "is_company": true,
+        "emails_in_text": [],
+        "websites_in_text": [],
+        "handles_in_text": {}
+      },
+      "scraped_at": "2026-12-31T20:01:14.228411+00:00",
+      "raw": null
+    },
+    {
+      "portal": "dice",
+      "external_id": "5ca316d4-3cfa-4e8c-ae3d-8601e53ff5de",
+      "url": "https://www.dice.com/job-detail/5ca316d4-3cfa-4e8c-ae3d-8601e53ff5de",
+      "title": "AWS Software Engineer",
+      "description": null,
+      "posted_at": null,
+      "posted_relative": "14d ago",
+      "type": "Depends on Experience",
+      "salary": null,
+      "location": "Plano, Texas",
+      "work_setting": null,
+      "skills": [],
+      "categories": [
+        "tech-job-board"
+      ],
+      "client": {
+        "company_name": "Tektree Systems Inc.",
+        "company_profile_url": "https://www.dice.com/company-profile/dda9786c-8a91-5e62-9312-8566c1cbd94e?companyname=Tektree%20Systems%20Inc.",
+        "is_company": true,
+        "emails_in_text": [],
+        "websites_in_text": [],
+        "handles_in_text": {}
+      },
+      "scraped_at": "2026-12-31T20:01:14.229487+00:00",
+      "raw": null
+    },
+    {
+      "portal": "dice",
+      "external_id": "7e334804-387c-4280-a509-91a9fc9af3b7",
+      "url": "https://www.dice.com/job-detail/7e334804-387c-4280-a509-91a9fc9af3b7",
+      "title": "Software Engineer",
+      "description": null,
+      "posted_at": null,
+      "posted_relative": "Today",
+      "type": "Full-time",
+      "salary": null,
+      "location": "Cartersville, Georgia",
+      "work_setting": null,
+      "skills": [],
+      "categories": [
+        "tech-job-board"
+      ],
+      "client": {
+        "company_name": "Textron, Inc.",
+        "company_profile_url": "https://www.dice.com/company-profile/86350eaf-c484-4420-9efd-0367702cee0e?companyname=Textron%2C%20Inc.",
+        "is_company": true,
+        "emails_in_text": [],
+        "websites_in_text": [],
+        "handles_in_text": {}
+      },
+      "scraped_at": "2026-12-31T20:01:11.610319+00:00",
+      "raw": null
+    },
+    {
+      "portal": "dice",
+      "external_id": "206e09cb-9f20-4662-ba5a-88e31da3fa4b",
+      "url": "https://www.dice.com/job-detail/206e09cb-9f20-4662-ba5a-88e31da3fa4b",
+      "title": "Software Engineer",
+      "description": null,
+      "posted_at": null,
+      "posted_relative": "Today",
+      "type": "Full-time",
+      "salary": "USD 89,700.00 - 162,150.00 per year",
+      "location": "Huntsville, Alabama",
+      "work_setting": null,
+      "skills": [],
+      "categories": [
+        "tech-job-board"
+      ],
+      "client": {
+        "company_name": "Leidos",
+        "company_profile_url": "https://www.dice.com/company-profile/6a143167-6eec-5586-8491-849dd65f3252?companyname=Leidos",
+        "is_company": true,
+        "emails_in_text": [],
+        "websites_in_text": [],
+        "handles_in_text": {}
+      },
+      "scraped_at": "2026-12-31T20:01:11.618232+00:00",
+      "raw": null
+    },
+    {
+      "portal": "dice",
+      "external_id": "188d7a4c-4fe6-4338-9fd3-cb382e81ed99",
+      "url": "https://www.dice.com/job-detail/188d7a4c-4fe6-4338-9fd3-cb382e81ed99",
+      "title": "Software Engineer",
+      "description": null,
+      "posted_at": null,
+      "posted_relative": "Today",
+      "type": "Full-time",
+      "salary": "USD 89,700.00 - 162,150.00 per year",
+      "location": "San Diego, California",
+      "work_setting": null,
+      "skills": [],
+      "categories": [
+        "tech-job-board"
+      ],
+      "client": {
+        "company_name": "Leidos",
+        "company_profile_url": "https://www.dice.com/company-profile/6a143167-6eec-5586-8491-849dd65f3252?companyname=Leidos",
+        "is_company": true,
+        "emails_in_text": [],
+        "websites_in_text": [],
+        "handles_in_text": {}
+      },
+      "scraped_at": "2026-12-31T20:01:11.627962+00:00",
+      "raw": null
+    },
+    {
+      "portal": "dice",
+      "external_id": "b9c31498-a4f1-4620-af62-00d81cf8be09",
+      "url": "https://www.dice.com/job-detail/b9c31498-a4f1-4620-af62-00d81cf8be09",
+      "title": "Software Engineer",
+      "description": null,
+      "posted_at": null,
+      "posted_relative": "Today",
+      "type": "Full-time",
+      "salary": "USD 90,300.00 - 189,600.00 per year",
+      "location": "Aberdeen, Maryland",
+      "work_setting": null,
+      "skills": [],
+      "categories": [
+        "tech-job-board"
+      ],
+      "client": {
+        "company_name": "CACI International, Inc.",
+        "company_profile_url": "https://www.dice.com/company-profile/91e6cc57-cfda-5fea-ac4e-8b7c40c23038?companyname=CACI%20International%2C%20Inc.",
+        "is_company": true,
+        "emails_in_text": [],
+        "websites_in_text": [],
+        "handles_in_text": {}
+      },
+      "scraped_at": "2026-12-31T20:01:11.629875+00:00",
+      "raw": null
+    },
+    {
+      "portal": "dice",
+      "external_id": "06604e16-2aae-4dd8-9bb6-c9299750e11a",
+      "url": "https://www.dice.com/job-detail/06604e16-2aae-4dd8-9bb6-c9299750e11a",
+      "title": "Software Engineer II",
+      "description": null,
+      "posted_at": null,
+      "posted_relative": "Today",
+      "type": "Contract",
+      "salary": "$58.00 - $58 per hour",
+      "location": "No location provided",
+      "work_setting": null,
+      "skills": [],
+      "categories": [
+        "tech-job-board"
+      ],
+      "client": {
+        "company_name": "BCforward",
+        "company_profile_url": "https://www.dice.com/company-profile/2240c038-e2de-57f4-a3b9-d4ea94d46434?companyname=BCforward",
+        "is_company": true,
+        "emails_in_text": [],
+        "websites_in_text": [],
+        "handles_in_text": {}
+      },
+      "scraped_at": "2026-12-31T18:03:17.611614+00:00",
+      "raw": null
+    },
+    {
+      "portal": "dice",
+      "external_id": "a4dc84b4-ba4f-4b39-b128-02283f9e35bb",
+      "url": "https://www.dice.com/job-detail/a4dc84b4-ba4f-4b39-b128-02283f9e35bb",
+      "title": "Software Engineer",
+      "description": null,
+      "posted_at": null,
+      "posted_relative": "Today",
+      "type": "Full-time",
+      "salary": "USD 65,700.00 - 134,400.00 per year",
+      "location": "Omaha, Nebraska",
+      "work_setting": null,
+      "skills": [],
+      "categories": [
+        "tech-job-board"
+      ],
+      "client": {
+        "company_name": "CACI International, Inc.",
+        "company_profile_url": "https://www.dice.com/company-profile/91e6cc57-cfda-5fea-ac4e-8b7c40c23038?companyname=CACI%20International%2C%20Inc.",
+        "is_company": true,
+        "emails_in_text": [],
+        "websites_in_text": [],
+        "handles_in_text": {}
+      },
+      "scraped_at": "2026-12-31T19:57:57.560182+00:00",
+      "raw": null
+    },
+    {
+      "portal": "dice",
+      "external_id": "7ed83444-b065-4e3e-bd07-5798345b73d4",
+      "url": "https://www.dice.com/job-detail/7ed83444-b065-4e3e-bd07-5798345b73d4",
+      "title": "Software Engineer",
+      "description": null,
+      "posted_at": null,
+      "posted_relative": "Today",
+      "type": "Contract",
+      "salary": "$65.00 - $80.00",
+      "location": "California",
+      "work_setting": null,
+      "skills": [],
+      "categories": [
+        "tech-job-board"
+      ],
+      "client": {
+        "company_name": "Brooksource",
+        "company_profile_url": "https://www.dice.com/company-profile/6ddf8e47-1c92-532a-a905-639d5d9c062a?companyname=Brooksource",
+        "is_company": true,
+        "emails_in_text": [],
+        "websites_in_text": [],
+        "handles_in_text": {}
+      },
+      "scraped_at": "2026-12-31T20:01:11.626584+00:00",
+      "raw": null
+    },
+    {
+      "portal": "dice",
+      "external_id": "1a145855-eb23-4438-a901-3ad8d0c18f94",
+      "url": "https://www.dice.com/job-detail/1a145855-eb23-4438-a901-3ad8d0c18f94",
+      "title": "Software Engineer",
+      "description": null,
+      "posted_at": null,
+      "posted_relative": "Today",
+      "type": "Full-time",
+      "salary": "USD 50.00 - 60.00 per hour",
+      "location": "Wakefield, Massachusetts",
+      "work_setting": null,
+      "skills": [],
+      "categories": [
+        "tech-job-board"
+      ],
+      "client": {
+        "company_name": "TEKsystems c/o Allegis Group",
+        "company_profile_url": "https://www.dice.com/company-profile/aea6b5a1-27f5-4903-a17a-57671c2c58bc?companyname=TEKsystems%20c%2Fo%20Allegis%20Group",
+        "is_company": true,
+        "emails_in_text": [],
+        "websites_in_text": [],
+        "handles_in_text": {}
+      },
+      "scraped_at": "2026-12-31T18:01:52.896303+00:00",
+      "raw": null
+    },
+    {
+      "portal": "dice",
+      "external_id": "f139a32b-dd81-480c-9554-7eb9b25be373",
+      "url": "https://www.dice.com/job-detail/f139a32b-dd81-480c-9554-7eb9b25be373",
+      "title": "Software Engineer",
+      "description": null,
+      "posted_at": null,
+      "posted_relative": "Today",
+      "type": "Contract",
+      "salary": "$45 - $55 hourly",
+      "location": "New York, New York",
+      "work_setting": null,
+      "skills": [],
+      "categories": [
+        "tech-job-board"
+      ],
+      "client": {
+        "company_name": "Kforce Technology Staffing",
+        "company_profile_url": "https://www.dice.com/company-profile/171741b7-87ab-5a96-90bf-be5a98023b9b?companyname=Kforce%20Technology%20Staffing",
+        "is_company": true,
+        "emails_in_text": [],
+        "websites_in_text": [],
+        "handles_in_text": {}
+      },
+      "scraped_at": "2026-12-31T19:57:56.134487+00:00",
+      "raw": null
+    },
+    {
+      "portal": "dice",
+      "external_id": "463d0680-bac4-4fd0-a432-bb4100917f9a",
+      "url": "https://www.dice.com/job-detail/463d0680-bac4-4fd0-a432-bb4100917f9a",
+      "title": "Software Engineer",
+      "description": null,
+      "posted_at": null,
+      "posted_relative": "Today",
+      "type": "Full-time",
+      "salary": "USD 79,400.00 - 162,700.00 per year",
+      "location": "Sterling, Virginia",
+      "work_setting": null,
+      "skills": [],
+      "categories": [
+        "tech-job-board"
+      ],
+      "client": {
+        "company_name": "CACI International, Inc.",
+        "company_profile_url": "https://www.dice.com/company-profile/91e6cc57-cfda-5fea-ac4e-8b7c40c23038?companyname=CACI%20International%2C%20Inc.",
+        "is_company": true,
+        "emails_in_text": [],
+        "websites_in_text": [],
+        "handles_in_text": {}
+      },
+      "scraped_at": "2026-12-31T19:59:35.703656+00:00",
+      "raw": null
+    },
+    {
+      "portal": "dice",
+      "external_id": "41321e39-b032-4405-be4a-da03984886fe",
+      "url": "https://www.dice.com/job-detail/41321e39-b032-4405-be4a-da03984886fe",
+      "title": "Software Engineer",
+      "description": null,
+      "posted_at": null,
+      "posted_relative": "Today",
+      "type": "Full-time",
+      "salary": "USD 90,300.00 - 189,600.00 per year",
+      "location": "Lisle, Illinois",
+      "work_setting": null,
+      "skills": [],
+      "categories": [
+        "tech-job-board"
+      ],
+      "client": {
+        "company_name": "CACI International, Inc.",
+        "company_profile_url": "https://www.dice.com/company-profile/91e6cc57-cfda-5fea-ac4e-8b7c40c23038?companyname=CACI%20International%2C%20Inc.",
+        "is_company": true,
+        "emails_in_text": [],
+        "websites_in_text": [],
+        "handles_in_text": {}
+      },
+      "scraped_at": "2026-12-31T20:01:11.631686+00:00",
+      "raw": null
+    },
+    {
+      "portal": "dice",
+      "external_id": "43506ea5-7fc4-4c97-a245-af9da22f3cf4",
+      "url": "https://www.dice.com/job-detail/43506ea5-7fc4-4c97-a245-af9da22f3cf4",
+      "title": "Software Engineer",
+      "description": null,
+      "posted_at": null,
+      "posted_relative": "Today",
+      "type": "Full-time",
+      "salary": "USD 89,700.00 - 162,150.00 per year",
+      "location": "Maryland",
+      "work_setting": null,
+      "skills": [],
+      "categories": [
+        "tech-job-board"
+      ],
+      "client": {
+        "company_name": "Leidos",
+        "company_profile_url": "https://www.dice.com/company-profile/6a143167-6eec-5586-8491-849dd65f3252?companyname=Leidos",
+        "is_company": true,
+        "emails_in_text": [],
+        "websites_in_text": [],
+        "handles_in_text": {}
+      },
+      "scraped_at": "2026-12-31T19:59:35.693704+00:00",
+      "raw": null
+    },
+    {
+      "portal": "dice",
+      "external_id": "6eaeb450-f896-49fe-8eb6-b1b306bed67e",
+      "url": "https://www.dice.com/job-detail/6eaeb450-f896-49fe-8eb6-b1b306bed67e",
+      "title": "Software Engineer",
+      "description": null,
+      "posted_at": null,
+      "posted_relative": "30+d ago",
+      "type": "Depends on Experience",
+      "salary": null,
+      "location": "Huntsville, Alabama",
+      "work_setting": null,
+      "skills": [],
+      "categories": [
+        "tech-job-board"
+      ],
+      "client": {
+        "company_name": "System One",
+        "company_profile_url": "https://www.dice.com/company-profile/2f8e8ca8-d45c-5665-9274-2f844223a099?companyname=System%20One",
+        "is_company": true,
+        "emails_in_text": [],
+        "websites_in_text": [],
+        "handles_in_text": {}
+      },
+      "scraped_at": "2026-12-31T20:01:14.230526+00:00",
+      "raw": null
+    },
+    {
+      "portal": "dice",
+      "external_id": "4290e43b-ba84-4e91-a392-221aab227179",
+      "url": "https://www.dice.com/job-detail/4290e43b-ba84-4e91-a392-221aab227179",
+      "title": "Software Engineer",
+      "description": null,
+      "posted_at": null,
+      "posted_relative": "Today",
+      "type": "Full-time",
+      "salary": "USD 71,650.00 - 129,250.00 per year",
+      "location": "Bethesda, Maryland",
+      "work_setting": null,
+      "skills": [],
+      "categories": [
+        "tech-job-board"
+      ],
+      "client": {
+        "company_name": "Leidos",
+        "company_profile_url": "https://www.dice.com/company-profile/6a143167-6eec-5586-8491-849dd65f3252?companyname=Leidos",
+        "is_company": true,
+        "emails_in_text": [],
+        "websites_in_text": [],
+        "handles_in_text": {}
+      },
+      "scraped_at": "2026-12-31T19:50:34.775766+00:00",
+      "raw": null
+    },
+    {
+      "portal": "dice",
+      "external_id": "cf92f6f8-dbd3-4d80-a242-a62495235a89",
+      "url": "https://www.dice.com/job-detail/cf92f6f8-dbd3-4d80-a242-a62495235a89",
+      "title": "Software Engineer",
+      "description": null,
+      "posted_at": null,
+      "posted_relative": "Today",
+      "type": "Full-time",
+      "salary": "USD 72,700.00 - 149,200.00 per year",
+      "location": "Columbia, Maryland",
+      "work_setting": null,
+      "skills": [],
+      "categories": [
+        "tech-job-board"
+      ],
+      "client": {
+        "company_name": "CACI International, Inc.",
+        "company_profile_url": "https://www.dice.com/company-profile/91e6cc57-cfda-5fea-ac4e-8b7c40c23038?companyname=CACI%20International%2C%20Inc.",
+        "is_company": true,
+        "emails_in_text": [],
+        "websites_in_text": [],
+        "handles_in_text": {}
+      },
+      "scraped_at": "2026-12-31T19:59:35.697330+00:00",
+      "raw": null
+    },
+    {
+      "portal": "dice",
+      "external_id": "31f59444-0eba-4ad4-9cc3-d0cbc2112c41",
+      "url": "https://www.dice.com/job-detail/31f59444-0eba-4ad4-9cc3-d0cbc2112c41",
+      "title": "Software Engineer",
+      "description": null,
+      "posted_at": null,
+      "posted_relative": "Today",
+      "type": "Full-time",
+      "salary": "USD 76,000.00 - 155,700.00 per year",
+      "location": "Denver, Colorado",
+      "work_setting": null,
+      "skills": [],
+      "categories": [
+        "tech-job-board"
+      ],
+      "client": {
+        "company_name": "CACI International, Inc.",
+        "company_profile_url": "https://www.dice.com/company-profile/91e6cc57-cfda-5fea-ac4e-8b7c40c23038?companyname=CACI%20International%2C%20Inc.",
+        "is_company": true,
+        "emails_in_text": [],
+        "websites_in_text": [],
+        "handles_in_text": {}
+      },
+      "scraped_at": "2026-12-31T19:59:35.699404+00:00",
+      "raw": null
+    },
+    {
+      "portal": "dice",
+      "external_id": "2918b237-ff49-4f34-9547-bc666bfc6505",
+      "url": "https://www.dice.com/job-detail/2918b237-ff49-4f34-9547-bc666bfc6505",
+      "title": "Software Engineer",
+      "description": null,
+      "posted_at": null,
+      "posted_relative": "Today",
+      "type": "Full-time",
+      "salary": "USD 59,600.00 - 108,100.00 per year",
+      "location": "Orlando, Florida",
+      "work_setting": null,
+      "skills": [],
+      "categories": [
+        "tech-job-board"
+      ],
+      "client": {
+        "company_name": "Leidos",
+        "company_profile_url": "https://www.dice.com/company-profile/6a143167-6eec-5586-8491-849dd65f3252?companyname=Leidos",
+        "is_company": true,
+        "emails_in_text": [],
+        "websites_in_text": [],
+        "handles_in_text": {}
+      },
+      "scraped_at": "2026-12-31T19:57:56.136602+00:00",
+      "raw": null
+    }
+  ]
+}

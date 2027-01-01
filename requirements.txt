@@ -1,0 +1,11 @@
+# Core dependencies (Python 3.10+)
+requests==2.34.2
+beautifulsoup4==4.15.0
+lxml==6.2.1
+
+# Backend API
+fastapi==0.170.8
+uvicorn[standard]==0.58.0
+
+# Added per-portal as needed:
+# playwright==...   # for JS-rendered / Cloudflare sites (needs: playwright install)

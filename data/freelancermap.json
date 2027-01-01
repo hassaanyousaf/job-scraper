@@ -1,0 +1,645 @@
+{
+  "portal": "freelancermap",
+  "last_run": "2026-12-31T20:00:06.346154+00:00",
+  "job_count": 22,
+  "jobs": [
+    {
+      "portal": "freelancermap",
+      "external_id": "dynamics-365-f-und-o-functional-consultant-hybrid-3090468",
+      "url": "https://www.freelancermap.com/project/dynamics-365-f-und-o-functional-consultant-hybrid-3090468",
+      "title": "Dynamics 365 F&O Functional Consultant, Hybrid",
+      "description": null,
+      "posted_at": null,
+      "posted_relative": "20:35",
+      "valid_through": null,
+      "type": "Agency contract (e.g. ANÜ)",
+      "work_setting": "On-site",
+      "starts": "ASAP",
+      "salary": null,
+      "location": "South West,, United Kingdom",
+      "skills": [],
+      "categories": [
+        "web-and-software-development"
+      ],
+      "client": {
+        "company_name": "Sanderson Recruitment Plc",
+        "is_company": true,
+        "country": "United Kingdom",
+        "emails_in_text": [],
+        "websites_in_text": [],
+        "handles_in_text": {}
+      },
+      "scraped_at": "2026-12-31T20:00:06.307999+00:00",
+      "raw": null
+    },
+    {
+      "portal": "freelancermap",
+      "external_id": "technical-security-architect-dv-cleared-3090467",
+      "url": "https://www.freelancermap.com/project/technical-security-architect-dv-cleared-3090467",
+      "title": "Technical Security Architect - DV Cleared",
+      "description": null,
+      "posted_at": null,
+      "posted_relative": "20:35",
+      "valid_through": null,
+      "type": "Freelance",
+      "work_setting": "On-site",
+      "starts": "ASAP",
+      "salary": null,
+      "location": "Hampshire,, United Kingdom",
+      "skills": [],
+      "categories": [
+        "web-and-software-development"
+      ],
+      "client": {
+        "company_name": "LA International Computer Consultants Ltd",
+        "is_company": true,
+        "country": "United Kingdom",
+        "emails_in_text": [],
+        "websites_in_text": [],
+        "handles_in_text": {}
+      },
+      "scraped_at": "2026-12-31T20:00:06.309740+00:00",
+      "raw": null
+    },
+    {
+      "portal": "freelancermap",
+      "external_id": "senior-front-office-ui-developer-react-typescript-rxjs-electronic-trading-3090455",
+      "url": "https://www.freelancermap.com/project/senior-front-office-ui-developer-react-typescript-rxjs-electronic-trading-3090455",
+      "title": "Senior Front-Office UI Developer (React/TypeScript/RxJS) - Electronic Trading",
+      "description": null,
+      "posted_at": null,
+      "posted_relative": "16:26",
+      "valid_through": null,
+      "type": "Freelance",
+      "work_setting": "On-site",
+      "starts": "ASAP",
+      "salary": null,
+      "location": "London,, United Kingdom",
+      "skills": [],
+      "categories": [
+        "web-and-software-development"
+      ],
+      "client": {
+        "company_name": "Scope AT Limited",
+        "is_company": true,
+        "country": "United Kingdom",
+        "emails_in_text": [],
+        "websites_in_text": [],
+        "handles_in_text": {}
+      },
+      "scraped_at": "2026-12-31T20:00:06.319804+00:00",
+      "raw": null
+    },
+    {
+      "portal": "freelancermap",
+      "external_id": "full-stack-developer-ruby-python-iac",
+      "url": "https://www.freelancermap.com/project/full-stack-developer-ruby-python-iac",
+      "title": "Full Stack Developer (Ruby/Python/IAC)",
+      "description": null,
+      "posted_at": null,
+      "posted_relative": "15:24",
+      "valid_through": null,
+      "type": "Freelance",
+      "work_setting": "On-site",
+      "starts": "ASAP",
+      "salary": null,
+      "location": "London,, United Kingdom",
+      "skills": [],
+      "categories": [
+        "web-and-software-development"
+      ],
+      "client": {
+        "company_name": "Summer-Browning Associates",
+        "is_company": true,
+        "country": "United Kingdom",
+        "emails_in_text": [],
+        "websites_in_text": [],
+        "handles_in_text": {}
+      },
+      "scraped_at": "2026-12-31T20:00:06.321790+00:00",
+      "raw": null
+    },
+    {
+      "portal": "freelancermap",
+      "external_id": "linux-and-distributed-filesystems-engineer-3090442",
+      "url": "https://www.freelancermap.com/project/linux-and-distributed-filesystems-engineer-3090442",
+      "title": "Linux and Distributed Filesystems Engineer",
+      "description": null,
+      "posted_at": null,
+      "posted_relative": "13:20",
+      "valid_through": null,
+      "type": "Freelance",
+      "work_setting": "On-site",
+      "starts": null,
+      "salary": null,
+      "location": "Lanarkshire,, United Kingdom",
+      "skills": [],
+      "categories": [
+        "web-and-software-development"
+      ],
+      "client": {
+        "company_name": "Robert Walters",
+        "is_company": true,
+        "country": "United Kingdom",
+        "emails_in_text": [],
+        "websites_in_text": [],
+        "handles_in_text": {}
+      },
+      "scraped_at": "2026-12-31T20:00:06.323767+00:00",
+      "raw": null
+    },
+    {
+      "portal": "freelancermap",
+      "external_id": "active-directory-consultant-3090439",
+      "url": "https://www.freelancermap.com/project/active-directory-consultant-3090439",
+      "title": "Active Directory Consultant",
+      "description": null,
+      "posted_at": null,
+      "posted_relative": "13:20",
+      "valid_through": null,
+      "type": "Agency contract (e.g. ANÜ)",
+      "work_setting": "On-site",
+      "starts": null,
+      "salary": null,
+      "location": "Yorkshire,, United Kingdom",
+      "skills": [],
+      "categories": [
+        "web-and-software-development"
+      ],
+      "client": {
+        "company_name": "Specialist Computer Centres PLC",
+        "is_company": true,
+        "country": "United Kingdom",
+        "emails_in_text": [],
+        "websites_in_text": [],
+        "handles_in_text": {}
+      },
+      "scraped_at": "2026-12-31T20:00:06.331466+00:00",
+      "raw": null
+    },
+    {
+      "portal": "freelancermap",
+      "external_id": "fel270110p7a1-it-team-lead-private-cloud-operations-kubernetes-sre-itsm",
+      "url": "https://www.freelancermap.com/project/fel270110p7a1-it-team-lead-private-cloud-operations-kubernetes-sre-itsm",
+      "title": "FEL270110P7A1: IT Team Lead Private Cloud Operations (Kubernetes, SRE, ITSM)",
+      "description": null,
+      "posted_at": null,
+      "posted_relative": "12:05",
+      "valid_through": null,
+      "type": "Freelance",
+      "work_setting": "60%remote",
+      "starts": "1 2027",
+      "salary": null,
+      "location": "Schaerbeek,, Belgium",
+      "skills": [],
+      "categories": [
+        "web-and-software-development"
+      ],
+      "client": {
+        "company_name": "joyIT Recruiting GmbH",
+        "is_company": true,
+        "country": "Belgium",
+        "emails_in_text": [],
+        "websites_in_text": [],
+        "handles_in_text": {}
+      },
+      "scraped_at": "2026-12-31T20:00:06.333503+00:00",
+      "raw": null
+    },
+    {
+      "portal": "freelancermap",
+      "external_id": "sap-hr-payroll-expert-3090419",
+      "url": "https://www.freelancermap.com/project/sap-hr-payroll-expert-3090419",
+      "title": "SAP HR/Payroll Expert",
+      "description": null,
+      "posted_at": null,
+      "posted_relative": "11:16",
+      "valid_through": null,
+      "type": "Freelance",
+      "work_setting": "On-site",
+      "starts": "ASAP",
+      "salary": null,
+      "location": "London,, United Kingdom",
+      "skills": [],
+      "categories": [
+        "web-and-software-development"
+      ],
+      "client": {
+        "company_name": "Reed Talent Solutions",
+        "is_company": true,
+        "country": "United Kingdom",
+        "emails_in_text": [],
+        "websites_in_text": [],
+        "handles_in_text": {}
+      },
+      "scraped_at": "2026-12-31T20:00:06.334793+00:00",
+      "raw": null
+    },
+    {
+      "portal": "freelancermap",
+      "external_id": "aws-devops-engineer-uk-pub-sector-active-sc-clearance-outside-ir35-3090413",
+      "url": "https://www.freelancermap.com/project/aws-devops-engineer-uk-pub-sector-active-sc-clearance-outside-ir35-3090413",
+      "title": "AWS DevOps Engineer - UK Pub Sector - ACTIVE SC CLEARANCE - Outside IR35",
+      "description": null,
+      "posted_at": null,
+      "posted_relative": "09:12",
+      "valid_through": null,
+      "type": "Freelance",
+      "work_setting": "On-site",
+      "starts": "ASAP",
+      "salary": null,
+      "location": "London,, United Kingdom",
+      "skills": [],
+      "categories": [
+        "web-and-software-development"
+      ],
+      "client": {
+        "company_name": "Tecknuovo Ltd",
+        "is_company": true,
+        "country": "United Kingdom",
+        "emails_in_text": [],
+        "websites_in_text": [],
+        "handles_in_text": {}
+      },
+      "scraped_at": "2026-12-31T20:00:06.336042+00:00",
+      "raw": null
+    },
+    {
+      "portal": "freelancermap",
+      "external_id": "sap-sd-consultant-remote-greek-speaking-3090409",
+      "url": "https://www.freelancermap.com/project/sap-sd-consultant-remote-greek-speaking-3090409",
+      "title": "SAP SD Consultant (REMOTE) - GREEK SPEAKING",
+      "description": null,
+      "posted_at": null,
+      "posted_relative": "09:12",
+      "valid_through": null,
+      "type": "Freelance",
+      "work_setting": "On-site",
+      "starts": "ASAP",
+      "salary": null,
+      "location": "Not Specified,, Greece",
+      "skills": [],
+      "categories": [
+        "web-and-software-development"
+      ],
+      "client": {
+        "company_name": "eurpeople Recruitment Ltd",
+        "is_company": true,
+        "country": "Greece",
+        "emails_in_text": [],
+        "websites_in_text": [],
+        "handles_in_text": {}
+      },
+      "scraped_at": "2026-12-31T20:00:06.337264+00:00",
+      "raw": null
+    },
+    {
+      "portal": "freelancermap",
+      "external_id": "iam-solution-architect-3090402",
+      "url": "https://www.freelancermap.com/project/iam-solution-architect-3090402",
+      "title": "IAM Solution Architect",
+      "description": null,
+      "posted_at": null,
+      "posted_relative": "30.12.2026",
+      "valid_through": null,
+      "type": "Freelance",
+      "work_setting": "On-site",
+      "starts": "ASAP",
+      "salary": null,
+      "location": "London,, United Kingdom",
+      "skills": [],
+      "categories": [
+        "web-and-software-development"
+      ],
+      "client": {
+        "company_name": "SKILLFINDER INTERNATIONAL",
+        "is_company": true,
+        "country": "United Kingdom",
+        "emails_in_text": [],
+        "websites_in_text": [],
+        "handles_in_text": {}
+      },
+      "scraped_at": "2026-12-31T20:00:06.338519+00:00",
+      "raw": null
+    },
+    {
+      "portal": "freelancermap",
+      "external_id": "m365-technical-sme",
+      "url": "https://www.freelancermap.com/project/m365-technical-sme",
+      "title": "M365 Technical SME",
+      "description": null,
+      "posted_at": null,
+      "posted_relative": "30.12.2026",
+      "valid_through": null,
+      "type": "Agency contract (e.g. ANÜ)",
+      "work_setting": "On-site",
+      "starts": "ASAP",
+      "salary": null,
+      "location": "Gloucestershire,, United Kingdom",
+      "skills": [],
+      "categories": [
+        "web-and-software-development"
+      ],
+      "client": {
+        "company_name": "LA International Computer Consultants Ltd",
+        "is_company": true,
+        "country": "United Kingdom",
+        "emails_in_text": [],
+        "websites_in_text": [],
+        "handles_in_text": {}
+      },
+      "scraped_at": "2026-12-31T20:00:06.342137+00:00",
+      "raw": null
+    },
+    {
+      "portal": "freelancermap",
+      "external_id": "scala-developer-3090396",
+      "url": "https://www.freelancermap.com/project/scala-developer-3090396",
+      "title": "Scala Developer",
+      "description": null,
+      "posted_at": null,
+      "posted_relative": "30.12.2026",
+      "valid_through": null,
+      "type": "Freelance",
+      "work_setting": "On-site",
+      "starts": "ASAP",
+      "salary": null,
+      "location": "Not Specified,, United Kingdom",
+      "skills": [],
+      "categories": [
+        "web-and-software-development"
+      ],
+      "client": {
+        "company_name": "Stealth IT Consulting",
+        "is_company": true,
+        "country": "United Kingdom",
+        "emails_in_text": [],
+        "websites_in_text": [],
+        "handles_in_text": {}
+      },
+      "scraped_at": "2026-12-31T20:00:06.343254+00:00",
+      "raw": null
+    },
+    {
+      "portal": "freelancermap",
+      "external_id": "senior-service-designer-apis-government-gds",
+      "url": "https://www.freelancermap.com/project/senior-service-designer-apis-government-gds",
+      "title": "Senior Service Designer - APIs - Government - GDS",
+      "description": null,
+      "posted_at": null,
+      "posted_relative": "30.12.2026",
+      "valid_through": null,
+      "type": "Freelance",
+      "work_setting": "On-site",
+      "starts": "ASAP (will wait)",
+      "salary": null,
+      "location": "Not Specified,, United Kingdom",
+      "skills": [],
+      "categories": [
+        "web-and-software-development"
+      ],
+      "client": {
+        "company_name": "Satigo Ltd",
+        "is_company": true,
+        "country": "United Kingdom",
+        "emails_in_text": [],
+        "websites_in_text": [],
+        "handles_in_text": {}
+      },
+      "scraped_at": "2026-12-31T20:00:06.344343+00:00",
+      "raw": null
+    },
+    {
+      "portal": "freelancermap",
+      "external_id": "security-assurance-architect-dv-cleared-3090465",
+      "url": "https://www.freelancermap.com/project/security-assurance-architect-dv-cleared-3090465",
+      "title": "Security Assurance Architect - DV Cleared",
+      "description": null,
+      "posted_at": null,
+      "posted_relative": "19:33",
+      "valid_through": null,
+      "type": "Freelance",
+      "work_setting": "On-site",
+      "starts": "ASAP",
+      "salary": null,
+      "location": "Hampshire,, United Kingdom",
+      "skills": [],
+      "categories": [
+        "web-and-software-development"
+      ],
+      "client": {
+        "company_name": "LA International Computer Consultants Ltd",
+        "is_company": true,
+        "country": "United Kingdom",
+        "emails_in_text": [],
+        "websites_in_text": [],
+        "handles_in_text": {}
+      },
+      "scraped_at": "2026-12-31T20:00:06.311423+00:00",
+      "raw": null
+    },
+    {
+      "portal": "freelancermap",
+      "external_id": "security-engineer-dv-cleared-3090464",
+      "url": "https://www.freelancermap.com/project/security-engineer-dv-cleared-3090464",
+      "title": "Security Engineer - DV Cleared",
+      "description": null,
+      "posted_at": null,
+      "posted_relative": "19:33",
+      "valid_through": null,
+      "type": "Freelance",
+      "work_setting": "On-site",
+      "starts": "ASAP",
+      "salary": null,
+      "location": "Hampshire,, United Kingdom",
+      "skills": [],
+      "categories": [
+        "web-and-software-development"
+      ],
+      "client": {
+        "company_name": "LA International Computer Consultants Ltd",
+        "is_company": true,
+        "country": "United Kingdom",
+        "emails_in_text": [],
+        "websites_in_text": [],
+        "handles_in_text": {}
+      },
+      "scraped_at": "2026-12-31T20:00:06.313107+00:00",
+      "raw": null
+    },
+    {
+      "portal": "freelancermap",
+      "external_id": "content-writer-3090460",
+      "url": "https://www.freelancermap.com/project/content-writer-3090460",
+      "title": "Content Writer",
+      "description": null,
+      "posted_at": null,
+      "posted_relative": "17:29",
+      "valid_through": null,
+      "type": "Freelance",
+      "work_setting": "On-site",
+      "starts": "ASAP",
+      "salary": null,
+      "location": "Sussex,, United Kingdom",
+      "skills": [],
+      "categories": [
+        "web-and-software-development"
+      ],
+      "client": {
+        "company_name": "GCS",
+        "is_company": true,
+        "country": "United Kingdom",
+        "emails_in_text": [],
+        "websites_in_text": [],
+        "handles_in_text": {}
+      },
+      "scraped_at": "2026-12-31T20:00:06.314787+00:00",
+      "raw": null
+    },
+    {
+      "portal": "freelancermap",
+      "external_id": "pega-programme-delivery-consultant",
+      "url": "https://www.freelancermap.com/project/pega-programme-delivery-consultant",
+      "title": "Pega Programme Delivery Consultant",
+      "description": null,
+      "posted_at": null,
+      "posted_relative": "16:26",
+      "valid_through": null,
+      "type": "Freelance",
+      "work_setting": "On-site",
+      "starts": "ASAP",
+      "salary": null,
+      "location": "England,, United Kingdom",
+      "skills": [],
+      "categories": [
+        "web-and-software-development"
+      ],
+      "client": {
+        "company_name": "Henderson Scott",
+        "is_company": true,
+        "country": "United Kingdom",
+        "emails_in_text": [],
+        "websites_in_text": [],
+        "handles_in_text": {}
+      },
+      "scraped_at": "2026-12-31T20:00:06.316452+00:00",
+      "raw": null
+    },
+    {
+      "portal": "freelancermap",
+      "external_id": "software-developer-mathematical-modelling-sc-cleared-hybrid",
+      "url": "https://www.freelancermap.com/project/software-developer-mathematical-modelling-sc-cleared-hybrid",
+      "title": "Software Developer - Mathematical modelling, SC Cleared, Hybrid",
+      "description": null,
+      "posted_at": null,
+      "posted_relative": "16:26",
+      "valid_through": null,
+      "type": "Freelance",
+      "work_setting": "On-site",
+      "starts": "11 January 2027",
+      "salary": null,
+      "location": "Hampshire,, United Kingdom",
+      "skills": [],
+      "categories": [
+        "web-and-software-development"
+      ],
+      "client": {
+        "company_name": "Bangura Solutions",
+        "is_company": true,
+        "country": "United Kingdom",
+        "emails_in_text": [],
+        "websites_in_text": [],
+        "handles_in_text": {}
+      },
+      "scraped_at": "2026-12-31T20:00:06.318121+00:00",
+      "raw": null
+    },
+    {
+      "portal": "freelancermap",
+      "external_id": "product-manager-3090441",
+      "url": "https://www.freelancermap.com/project/product-manager-3090441",
+      "title": "Product Manager",
+      "description": null,
+      "posted_at": null,
+      "posted_relative": "13:20",
+      "valid_through": null,
+      "type": "Freelance",
+      "work_setting": "On-site",
+      "starts": "2026-12-31",
+      "salary": null,
+      "location": "London,, United Kingdom",
+      "skills": [],
+      "categories": [
+        "web-and-software-development"
+      ],
+      "client": {
+        "company_name": "TEKsystems",
+        "is_company": true,
+        "country": "United Kingdom",
+        "emails_in_text": [],
+        "websites_in_text": [],
+        "handles_in_text": {}
+      },
+      "scraped_at": "2026-12-31T20:00:06.325658+00:00",
+      "raw": null
+    },
+    {
+      "portal": "freelancermap",
+      "external_id": "technical-architect-domain-modelling-outside-ir35",
+      "url": "https://www.freelancermap.com/project/technical-architect-domain-modelling-outside-ir35",
+      "title": "Technical Architect (Domain Modelling) - OUTSIDE IR35",
+      "description": null,
+      "posted_at": null,
+      "posted_relative": "13:20",
+      "valid_through": null,
+      "type": "Freelance",
+      "work_setting": "On-site",
+      "starts": "18th Janurary 2027",
+      "salary": null,
+      "location": "London,, United Kingdom",
+      "skills": [],
+      "categories": [
+        "web-and-software-development"
+      ],
+      "client": {
+        "company_name": "Tecknuovo Ltd",
+        "is_company": true,
+        "country": "United Kingdom",
+        "emails_in_text": [],
+        "websites_in_text": [],
+        "handles_in_text": {}
+      },
+      "scraped_at": "2026-12-31T20:00:06.327990+00:00",
+      "raw": null
+    },
+    {
+      "portal": "freelancermap",
+      "external_id": "data-research-analyst-research-support",
+      "url": "https://www.freelancermap.com/project/data-research-analyst-research-support",
+      "title": "Data Research Analyst - Research Support",
+      "description": null,
+      "posted_at": null,
+      "posted_relative": "30.12.2026",
+      "valid_through": null,
+      "type": "Agency contract (e.g. ANÜ)",
+      "work_setting": "On-site",
+      "starts": null,
+      "salary": null,
+      "location": "London,, United Kingdom",
+      "skills": [],
+      "categories": [
+        "web-and-software-development"
+      ],
+      "client": {
+        "company_name": "Lorien",
+        "is_company": true,
+        "country": "United Kingdom",
+        "emails_in_text": [],
+        "websites_in_text": [],
+        "handles_in_text": {}
+      },
+      "scraped_at": "2026-12-31T20:00:06.339902+00:00",
+      "raw": null
+    }
+  ]
+}
